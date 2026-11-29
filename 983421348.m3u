@@ -863,5 +863,7 @@ http://sourcexc.com:8080/live/focusstream/25514299/906425.ts
 http://sourcexc.com:8080/live/focusstream/25514299/906428.ts
 #EXTINF:-1  tvg-name="ТНВ-Планета" tvg-logo="http://peaktv.su/img/logos/federal/tnv.png" group-title="Rus",ТНВ-Планета
 http://sourcexc.com:8080/live/focusstream/25514299/906430.ts
+#EXTM3U
+#EXTINF:-1 tvg-name="Channel 1" group-title="Guruhlanmagan",Channel 1
 https://cdn509.ecanlitvizle.live/naxcivantv.m3u8?tkn=MTHJZ3QxzbWiLuqtzx90yA&tms=1795948194&hst=www.ecanlitvizle.live&ip=158.181.44.176&utkn=0da68b9d40b2b53705d2a58f226f0b23&ch=naxcivan-tv-izle.m3u8
 
