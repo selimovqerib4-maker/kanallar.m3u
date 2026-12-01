@@ -62,7 +62,7 @@ https://catcast.ismailturret.workers.dev/bayzan-music.m3u8
 #EXTINF:-1 group-title="Azərbaycan",TV1
 https://gw1.srtstream.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Sirius Tv
-https://zemmedya.com/free/hls/zem/siriushdtv.m3u8
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
 #EXTINF:-1 group-title="Musiqi",Ulduz Tv
 https://catcast.ismailturret.workers.dev/ulduz-tv.m3u8
 #EXTINF:-1 group-title="Musiqi",Kanal 65
