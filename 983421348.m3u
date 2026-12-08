@@ -1,1 +1,820 @@
+#EXTM3U
+#EXTINF:-1 group-title="Azərbaycan",AZAD AZERBAYCAN TV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Xəzər Tv
+https://sunar.impresents.workers.dev/xezertv
+#EXTINF:-1 group-title="Azərbaycan",İctimai Tv HD
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Arb Tv
+https://sunar.impresents.workers.dev/arb
+#EXTINF:-1 group-title="Azərbaycan",Space Tv
+https://sunar.impresents.workers.dev/spacetv
+#EXTINF:-1 group-title="Azərbaycan",Baku Tv Xəbər
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Arb24 Xəbər
+https://sunar.impresents.workers.dev/arb24
+#EXTINF:-1 group-title="Azərbaycan",Real Tv
+https://sunar.impresents.workers.dev/realtv
+#EXTINF:-1 tvg-id="APA TV" group-title="Azərbaycan",APA Tv Xəbər
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Kanal S ( Şəki )
+https://sunar.impresents.workers.dev/kanals
+#EXTINF:-1 group-title="Azərbaycan",MTV Azərbaycan
+https://sunar.impresents.workers.dev/myztv
+#EXTINF:-1 group-title="Azərbaycan",Dunya TV
+https://stream.dunyatv.az/live/dunyatv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Medeniyyet Tv
+http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/2197/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",AZTV
+http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/32205/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Bu Şəhərdə
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-bueherde.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Arb Günəş
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/HYFT9KYHFQG2S4/2189/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",LİVE TV
+https://tv.mobyservice.ru/livetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Azərbaycan",BTV Xəbər
+https://btvxeber.com/hls/live/main_stream.m3u8
+#EXTINF:-1 group-title="Azərbaycan",TV1
+https://gw1.srtstream.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
+#EXTINF:-1,Səs Tv Xəbər
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/632425.ts
+#EXTINF:-1 group-title="Film",Sirius City Tv
+https://catcast.ismailturret.workers.dev/https://catcast.tv/sirius-citytv.m3u8
+#EXTINF:-1 group-title="Film",Sirius_klassika_tv
+https://catcast.ismailturret.workers.dev/https://catcast.tv/sirius_klassika_tv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC Azerbaijan
+http://fcpkjln3.lunexas.top/iptv/WEALRY5P4CFLY4/2196/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",FTV
+http://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/wmtts1ky.png" group-title="Azərbaycan",TV36
+https://zemmedya.online/tv36/hls/yayin/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Şirvan Tv
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632449
+#EXTINF:-1 group-title="Azərbaycan",AYAZ TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/480p/480p.m3u8
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Showplus Tv
+http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/16067/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Könül Tv
+http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",SİMVOL TV
+https://ip100.radyotelekomtv.com:3274/hybrid/play.m3u8
+#EXTINF:-1 group-title="Musiqi",MAHNI TV
+https://mahnitvonline.xyz/mahnitv/index.m3u8
+#EXTINF:-1 group-title="Belgesel",ALVIN OVCU TV
+https://catcast.ismailturret.workers.dev/AlvinOvcu.m3u8
+#EXTINF:-1 group-title="Musiqi",Bayzan Music
+https://catcast.ismailturret.workers.dev/bayzan-music.m3u8
+#EXTINF:-1 group-title="Azərbaycan",GUNAZ TV
+https://cdn509.canlitvizle.tv/gunaztv.m3u8?tkn=zgkRiQBl-asee1aklrz7Hg&tms=1796414208&hst=iframe.canlitvizle.tv&ip=158.181.44.254&utkn=0da68b9d40b2b53705d2a58f226f0b23&ch=gunaz-tv
+#EXTINF:-1 group-title="Azərbaycan",Music Azerbaijan Pop
+http://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
+#EXTINF:-1 group-title="Musiqi",Ulduz Tv
+https://catcast.ismailturret.workers.dev/ulduz-tv.m3u8
+#EXTINF:-1 group-title="Musiqi",Kanal 65
+https://catcast.ismailturret.workers.dev/https://catcast.tv/kanal65.m3u8
+#EXTINF:-1 group-title="Musiqi",Now-music
+https://catcast.ismailturret.workers.dev/https://catcast.tv/now-music.m3u8
+#EXTINF:-1 tvg-id="Kapaz TV" group-title="Musiqi",Kəpəz TV
+http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:-1 group-title="Musiqi",Könül Tv Music
+https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
+#EXTINF:-1 tvg-name="RIHAT MUSIC TV HD" group-title="Musiqi",RIHAT MUSIC TV HD
+https://catcast.ismailturret.workers.dev/rihattv.m3u8
+#EXTINF:-1 group-title="Musiqi",MusicAzerbaijan Tv
+http://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1 group-title="Musiqi",KNtv
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Musiqi",MAX TV
+https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azstar Tv
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632408
+#EXTINF:-1 group-title="Musiqi",VOSTOK TV
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 group-title="Musiqi",ELAMUSIC
+https://catcast.ismailturret.workers.dev/elamusic.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İdman Tv
+http://bigbosstv.live/live:iptvtree/DNKIsU0W6VIFxhzW/34969
+#EXTINF:-1 group-title="Azərbaycan",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Sport Tv
+http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/31926/index.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT1.png" group-title="Türk",TRT 1 HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/109346.ts
+#EXTINF:-1 group-title="Türk",TRT Türk
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/109346.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Kanal7.png" group-title="Türk",KANAL 7 HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94082.ts
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-name="KANAL 7 Avrupa TR" tvg-logo="https://picon-13398.kxcdn.com/kanal7avrupatr.jpg" group-title="Türk",KANAL 7 AVRUPA HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94083.ts
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Belgesel",TRT BELGESEL
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=834948&extension=ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Atv.png" group-title="Türk",ATV HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94068.ts
+#EXTINF:-1 group-title="Türk",Euro D
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94096.ts
+#EXTINF:-1 group-title="Türk",Atv Avrupa
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94094.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/A2.png" group-title="Türk",A2 HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 group-title="Türk",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
+#EXTINF:-1 group-title="Türk",Şaban Tv 9
+http://cineplus-yesilcam.supersatadmin.workers.dev/cineplusyesilcam.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/showtv.png" group-title="Türk",SHOW TV
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94066.ts
+#EXTINF:-1 group-title="Türk",ShowTürk HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94092.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/FOXTV.png" group-title="Türk",NOW TV
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94076.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/KanalD.png" group-title="Türk",KANAL D
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94070.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/startv.png" group-title="Türk",STAR TV HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94072.ts
+#EXTINF:1 tvg-id="birtv.tr" tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/logo_293.png?v=9" group-title="Türk",Bİ KANAL
+https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
+#EXTINF:-1 group-title="Türk",EURO STAR
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94095.ts
+#EXTINF:-1 tvg-name="TABII TV" tvg-logo="https://logolarimiz.com/logo/Turkiye/Tabii.png" group-title="Türk",TABII TV
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/655171.ts
+#EXTINF:-1 group-title="Türk",360 HD
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/BeyazTV.png" group-title="Türk",BEYAZ TV HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94080.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT2.png" group-title="Türk",TRT 2
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94063.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Teve2_logo.png" group-title="Türk",TEVE 2 HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94084.ts
+#EXTINF:-1 group-title="Türk",TRT Avaz
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94098.ts
+#EXTINF:-1 group-title="Türk",MC EU
+https://n2.burst.cdn.jetstre.am/session/450f4c594b612903b7d42d421fb93c21/sz/mceutv/wowza4/live/mc2/chunklist.m3u8
+#EXTINF:-1 group-title="Türk",Tv8 HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94074.ts
+#EXTINF:-1 group-title="Türk",Tv8.5
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94078.ts
+#EXTINF:-1 group-title="Türk",Tv 8 INT
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94097.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 1
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/kurtlar-vadisi-pusu.m3u8
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 2
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimekurtlarvadisi.m3u8
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 3
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/459377.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 4
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438351.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 1-150 Bölüm
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/210324
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 151-300 Bölüm
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/210325
+#EXTINF:-1 group-title="Türk Serialları 7/24",Adanalı
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/458875.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ezel
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438288.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Aliye
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438309.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Gönül Dağı
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546427
+#EXTINF:-1 group-title="Türk Serialları 7/24",Lale Devri
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546350
+#EXTINF:-1 group-title="Türk Serialları 7/24",Zərda
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438381.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Aşkı Memnu
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/458939.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Çiçek Taksı
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/459064.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kırmızı Oda
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/460195.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Adını Feriha Koydum
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438308.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Binbir Gece
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438318.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Çiçek Taksi 2
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438323.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Çukur
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438325.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Dudaktan Kalbe
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438330.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Fatmagülün Suçu Ne
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438334.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Içerde
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438341.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Seksenler
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438364.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yaprak Dökümü
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438376.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ası
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546375
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ramo
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546266
+#EXTINF:-1 group-title="Türk Serialları 7/24",Içerde
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546311
+#EXTINF:-1 group-title="Türk Serialları 7/24",Siyah Beyaz Aşk
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546338
+#EXTINF:-1 group-title="Türk Serialları 7/24",Mahkum
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546351
+#EXTINF:-1 group-title="Türk Serialları 7/24",Sen Anlat Karadeniz
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546358
+#EXTINF:-1 group-title="Türk Serialları 7/24",Zumruduanka
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546383
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yabancı Damat
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546397
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yurek Çıkmazı
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546448
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ezel 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546341
+#EXTINF:-1 group-title="Türk Serialları 7/24",Fatma Gülün Suçu Ne 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546301
+#EXTINF:-1 group-title="Türk Serialları 7/24",Balkan Ninnisi
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546388
+#EXTINF:-1 group-title="Türk Serialları 7/24",Binbir Gece 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/210323
+#EXTINF:-1 group-title="Türk Serialları 7/24",Arıza
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/210309
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yedi Güzel Adam
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438377.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Bir Zamanlar Çukurova
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546261
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yeraltı
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438379.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yedi Numara
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438378.ts
+#EXTINF:-1 group-title="Sinema",Hababam Sınıfı
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/458713.ts
+#EXTINF:-1 group-title="Sinema",Kemal Sunal
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/458716.ts
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 1
+https://iptv.reeltu.com/vavoo?id=4275446197442fb43a2e5e
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 2
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-kemalsunal.m3u8
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 3
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playertest.m3u8
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 4
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-kemalsunal%203.m3u8
+#EXTINF:-1 tvg-id="KemalSunal1.tr" tvg-name="Kemal Sunal 1" group-title="Sinema",Kemal Sunal 5
+https://v2.catcast.tv/content/50433/seg-25528538-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="KemalSunal3.tr" tvg-name="Kemal Sunal 3" group-title="Sinema",Kemal Sunal 6
+https://v2.catcast.tv/content/50563/seg-25665470-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Sinema",TR :Kemal Sunal 7
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/9265
+#EXTINF:-1 group-title="Sinema",TR : Kemal Sunal 8
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189143
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 9
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112145
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 10
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112144
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 11
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112143
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 12
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112142
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 13
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112141
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 14
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112140
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 15
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112139
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 16
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112138
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 17
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112137
+#EXTINF:-1 group-title="Film",Hind_Filmleri-2
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-2.m3u8
+#EXTINF:-1 group-title="Film",Hind _Filmleri-3
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-3.m3u8
+#EXTINF:-1 group-title="Film",Hind_Filmleri-4
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-4.m3u8
+#EXTINF:-1 group-title="Film",Hind_Filmleri-5
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-5.m3u8
+#EXTINF:-1 group-title="Film",Hind_Filmleri-6
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-6.m3u8
+#EXTINF:-1 group-title="Film",Hind_Filmleri-7
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-7.m3u8
+#EXTINF:-1 group-title="Türk",Tivi6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 group-title="Belgesel",Yaban Hayatı
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/yaban-hayat.m3u8
+#EXTINF:-1 group-title="Türk",TYT Türk
+http://bigbosstv.live/live:iptvtree/DNKIsU0W6VIFxhzW/662259
+#EXTINF:-1 tvg-name="RIHAT TV HD" group-title="Türk",RIHAT TV HD
+https://cdn4.yayin.com.tr/rihattv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",TV41
+http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/6752/index.m3u8
+#EXTINF:-1 group-title="Türk",KANAL AVRUPA
+https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v2a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",İSVİÇRE TV
+https://i41.ozelip.com:3269/hybrid/play.m3u8
+#EXTINF:-1 group-title="Türk",CENNETMAHELLESİ
+https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
+#EXTINF:-1 group-title="Türk",Patı Tv
+http://45.88.139.156/d/live/out.m3u8
+#EXTINF:-1 group-title="Türk",Cine5tv
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",Cine1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
+#EXTINF:-1 group-title="Türk",Zem Tv
+http://45.158.14.16/ZemTv/live/index.m3u8
+#EXTINF:-1 group-title="Türk",TVB TV
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+#EXTINF:-1 group-title="Belgesel",Yaban Tv
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/676681
+#EXTINF:-1 group-title="Türk",Rizetürk tv
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Sirius Tv
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
+#EXTINF:-1 group-title="Belgesel",mister bean
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/cb573e1f796c618984cb3c66cef94282f3601ef24833ca3571ab528709984d3ff9cfeec0f34bf1695a8d0bd8335e3e54546f9a048b7d05cfc37ba90735611f7692ceaf2d8c9c145ab38d0d2f2be2787c2dc42a2d0cff4008bbc8204aef1caf7c1711e90064573cffd2639f0731e51bde464d03bfdc9e3868576a45af5f72dda27f1e58bf7ff6a818d198f99fcf348368f532d3ed6df8d98544ec12dd339b3aa7ba96f7a00f8198917da851a218005a1451bacf2add9913e78ce80943fc7b4b174b0106c2596dc68be085dad4167ec5dc00f56dc8442bdbd266/154/426x240_411840/index.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-2
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-2.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-3
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-3.m3u8
+#EXTINF:-1 group-title="Belgesel",turk tv film
+https://catcast.ismailturret.workers.dev/turkuzplay1.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-4
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-4.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-5
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-5.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-6
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-6.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-8
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-8.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-9
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-9.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-10
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-10.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action 3
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-action3.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action 5
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-action5.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action 2
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-acsion2.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Premium 6
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema_premium-6.m3u8
+#EXTINF:-1 group-title="Film",Player Komedi Azfilm
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-azfilm.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerc%C4%B1nema.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Tamaşa Tv
+https://catcast.ismailturret.workers.dev/https://catcast.tv/sirius-tamasatv.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action 6
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercnema-action6.m3u8
+#EXTINF:-1 group-title="Sinema",Ferdi Tayfur
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112155
+#EXTINF:-1 group-title="Sinema",Orhan Gencebay
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112152
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 1
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112116
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112115
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokagi 3
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112114
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 4
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112113
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 5
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112112
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 6
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112111
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 7
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112110
+#EXTINF:-1 group-title="Sinema",Türkan Şoray 1
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112163
+#EXTINF:-1 group-title="Sinema",Türkan Şoray 3
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112162
+#EXTINF:-1 group-title="Sinema",Türkan Şoray 3
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112161
+#EXTINF:-1 group-title="Sinema",F Sinema
+https://btc.zemmedya.online/hls/yayin/index.m3u8
+#EXTINF:-1 group-title="Sinema",Zeki-Metin 1
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112148
+#EXTINF:-1 group-title="Sinema",Zeki-Metin 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112147
+#EXTINF:-1 group-title="Türk",Sdmtv
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",Kanal 12
+https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
+#EXTINF:-1 group-title="Belgesel",powertürk slow
+http://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 group-title="Türk",Kocaeli TV HD
+https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
+#EXTINF:-1 group-title="Sinema",Playerfilm Türkiye
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerfilm%20turkiye.m3u8
+#EXTINF:-1 group-title="Musiqi",Dreamtürk
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/342279.ts
+#EXTINF:-1 group-title="Türk",Meltem Tv
+https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
+#EXTINF:-1 group-title="Türk",TRT NOSTALJİ
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
+#EXTINF:-1 group-title="Türk",Yeşil Deniz 7/24
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/yesil-deniz.m3u8
+#EXTINF:-1 group-title="Türk",Göpsen Tv
+https://canli.gopsentv.com:3604/stream/play.m3u8
+#EXTINF:-1 group-title="Sinema",HABABAM SINIFI
+https://catcast.ismailturret.workers.dev/hababam.m3u8
+#EXTINF:-1 group-title="Musiqi",Itv Music uzbekistan
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632401
+#EXTINF:-1 group-title="Musiqi",Nef Tv
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632421
+#EXTINF:-1 tvg-name="AZ: NEW TV HD" group-title="Sinema",Yeşilcam Filmleri
+http://sourcexc.com:8080/live/focusstream/25514299/783134.ts
+#EXTINF:-1 group-title="Sinema",TR : Proturk LOCA 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189128
+#EXTINF:-1 group-title="Sinema",TR : Proturk Bilim Kurgu HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189129
+#EXTINF:-1 group-title="Sinema",TR : Proturk Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189130
+#EXTINF:-1 group-title="Sinema",TR : Proturk Gerilim HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189131
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/59Cd5mGN/viasat-epic-drama.png" group-title="Sinema",VİASAT EPİC DRAMA
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:C0:8F:65&stream=1471701&extension=ts&play_token=POSWGUQYoB
+#EXTINF:-1  group-title="Sinema",RİZE TÜRK
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Max Yeşilçam
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxyesilcam.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Max Deadpool
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxdeadpool.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Max Korku
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxkorku.m3u8
+#EXTINF:-1 group-title="Musiqi",Kralpop Tv
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/553919.ts
+#EXTINF:-1 group-title="Musiqi",Bayzan Hits
+https://catcast.ismailturret.workers.dev/bayzan-hits.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Max Dağ
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxdag.m3u8
+#EXTINF:-1 group-title="Musiqi",Channel6 Tv
+https://cdn4.yayin.com.tr/channel6tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",Tv25
+https://raw.githubusercontent.com/fraudiay79/strm/refs/heads/main/platforms/links/ge/tv25.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Prime Eşref Tek
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeesreftek.m3u8
+#EXTINF:-1 group-title="Türk",Begen Tv
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+#EXTINF:-1 group-title="Türk",Flux tv
+https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Prime Bizimkiler
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimebizimkiler.m3u8
+#EXTINF:-1 group-title="Sinema",TR : Proturk Korku HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189132
+#EXTINF:-1 group-title="Sinema",TR : Proturk DRAM HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189133
+#EXTINF:-1 group-title="Sinema",TR : Proturk Fantastic HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189134
+#EXTINF:-1 group-title="Sinema",TR : Proturk Macera HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189135
+#EXTINF:-1 group-title="Sinema",TR : Proturk Comedy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189136
+#EXTINF:-1 group-title="Sinema",TR : Proturk Vizyon HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189137
+#EXTINF:-1 group-title="Sinema",TR : Proturk Yerli HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189138
+#EXTINF:-1 group-title="Sinema",TR : Proturk Uzakdoğu HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189139
+#EXTINF:-1 group-title="Sinema",TR : Proturk Western HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189140
+#EXTINF:-1 group-title="Sinema",TR : Proturk Orjinal HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189142
+#EXTINF:-1 group-title="Sinema",TR : Proturk Yeşilçam HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189144
+#EXTINF:-1 group-title="Sinema",TR : Arena BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189146
+#EXTINF:-1 group-title="Sinema",TR : FIX Cinema Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189147
+#EXTINF:-1 group-title="Sinema",TR : KING BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189148
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189149
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Fantastic HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189150
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Bilim Kurgu HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189151
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Macera HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189152
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Korku HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189153
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Comedy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189154
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX DRAM HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189155
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Western HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189156
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Vizyon HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189157
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Yerli HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189158
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX GOLD HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189159
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Marvel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189160
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Yeşilçam HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189161
+#EXTINF:-1 group-title="Sinema",TR : REAL BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189162
+#EXTINF:-1 group-title="Sinema",TR : Dream BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189163
+#EXTINF:-1 group-title="Sinema",TR : FILM BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189164
+#EXTINF:-1 group-title="Sinema",TR : Smart BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189165
+#EXTINF:-1 group-title="Sinema",TR : Global BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189166
+#EXTINF:-1 group-title="Sinema",TR : Sinevizyon TURK 7 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/9214
+#EXTINF:-1 group-title="Sinema",TR : MAX Premier HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/9255
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W3LFzchs/images-removebg-preview-(3).png" group-title="Sinema",DENİZ POSTASI
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png" group-title="Sinema",CİNE5 TV
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d0YrbxXS/12029-removebg-preview.png" group-title="Sinema",TELEZEN
+https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/telezentvchannel.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4ySpcvvF/37593099-ico.png" group-title="Sinema",CENNET MAHALLESİ TV
+https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title="Sinema",TIVIONE SERIES 4
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197150&extension=ts&play_token=Qyg7xZtKPS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title="Sinema",TIVIONE BOX OFFICE 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197154&extension=ts&play_token=DhHmxaaEy1
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ARABIA/TiviOneENTERTAINMENT/TiviOne-movies-183472.png" group-title="Sinema",TIVIONE MOVIES TURK
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197155&extension=ts&play_token=bGp1orGGzP
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title="Sinema",TIVIONE BOX OFFICE 3
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197152&extension=ts&play_token=fkElbmWwon
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/DiziSmartPremium.tr.png" group-title="Sinema",DIZISMART PREMIUM
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197141&extension=ts&play_token=DviKGVpwou
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197130&extension=ts&play_token=OGpmnWnGk8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_MOVIES_Premiere.png" group-title="Sinema",TIVIONE MOVIES PREMIERE 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197142&extension=ts&play_token=a2Cuv0JYUx
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title="Sinema",TIVIONE SERIES 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197148&extension=ts&play_token=AZ1nfBwDC5
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title="Sinema",TIVIONE BOX OFFICE 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197153&extension=ts&play_token=X6RnnsIbuZ
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dizzismart_classic.png" group-title="Sinema",MOVIESMART CLASSIC
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197139&extension=ts&play_token=ZOc5rxcKi6
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dizzismart_classic.png" group-title="Sinema",MOVIESMART TURK
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197136&extension=ts&play_token=XUCMlJbssm
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title="Sinema",TIVIONE SERIES 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197146&extension=ts&play_token=1rohPQEEBT
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_MOVIES_Premiere.png" group-title="Sinema",TIVIONE MOVIES PREMIERE 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197143&extension=ts&play_token=TIWsWdf93Z
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV 1001
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197121&extension=ts&play_token=jNoNfQTSEm
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV AKSIYON 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197133&extension=ts&play_token=vz7x3ifk8a
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV AILE 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197131&extension=ts&play_token=X9NOzCl3Xm
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197129&extension=ts&play_token=zLg0pNC7FA
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV 1002
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197120&extension=ts&play_token=4qs9Rb6Vm6
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV AKSIYON 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197134&extension=ts&play_token=nFUwnunQ3l
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV KOMEDI 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197125&extension=ts&play_token=WptkWfQkrP
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV KOMEDI 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197126&extension=ts&play_token=VsyScjJNVY
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV AILE 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197132&extension=ts&play_token=Bbe8LhucdQ
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dizzismart.png" group-title="Sinema",DIZISMART MAX
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197140&extension=ts&play_token=IsxEkfERFU
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/640px-Epic-Drama.png" group-title="Sinema",EPIC DRAMA
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197138&extension=ts&play_token=3Go4nzhX4j
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",AKSIYON 1
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275555&extension=ts&play_token=BbF3r8bw7o
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",AKSIYON 3
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275553&extension=ts&play_token=QU7r6URZrk
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",AKSIYON 2
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275554&extension=ts&play_token=OnNqa4ssRA
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",SINEMA TURK 3
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275542&extension=ts&play_token=ONhvMMDFFm
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",VIZYON 2
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275539&extension=ts&play_token=Ggsjm8WaZW
+#EXTINF:-1 group-title="Rus",Nashe-novoe- kino
+http://ost.mymagic.tv/fa2lub19oaV9hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYyL25hc2hlX25vdm9lX2tpbm9fbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjciLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbmFzaGVfbm92b2V/video.m3u8
+#EXTINF:-1 group-title="Rus",Radnoe-Kino
+http://ost.mymagic.tv/oaV9hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYyL25hc2hlX2tpbm9fbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjE1IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbmFzaGVfa2lub19/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinoxit
+http://ost.mymagic.tv/hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnY1L2tpbm9oaXRfbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjIzIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub2hpdF9oaV9/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinomiks
+http://ost.mymagic.tv/fYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi9raW5vcGx1c19sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMzQiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub3BsdXNfaGl/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinosemiya
+http://ost.mymagic.tv/fYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi9wcmVtaWVyYV9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNjAiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcHJlbWllcmFfaGl/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinosvidanie
+http://ost.mymagic.tv/fYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi9raW5va2x1Yl9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTAzIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub2tsdWJfaGl/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinopremeira
+http://ost.mymagic.tv/fYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi9oZF9raW5vMV9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTU3IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvaGRfa2lubzFfaGl/video.m3u8
+#EXTINF:-1 group-title="Rus",Tv1000
+http://ost.mymagic.tv/zL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjIvdHYxMDAwX2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxMjYiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdHYxMDAwX2hpX2F/video.m3u8
+#EXTINF:-1 group-title="Rus",Tv1000-Russkoe Kino
+http://ost.mymagic.tv/faGlfYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi90dl8xMDAwX3J1c19sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTI3IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdHZfMTAwMF9ydXN/video.m3u8
+#EXTINF:-1 group-title="Rus",Tv1000 Action
+http://ost.mymagic.tv/vbl9oaV9hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnY1L3R2MTAwMF9hY3Rpb25fbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjEyOCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdHYxMDAwX2FjdGl/video.m3u8
+#EXTINF:-1 group-title="Rus",İlluzion-Plus
+http://ost.mymagic.tv/1c19oZC92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYzL2lsbHV6aW9uX3BsdXNfbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjU2OSIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvaWxsdXppb25fcGx/video.m3u8
+#EXTINF:-1 group-title="Rus",Russky-İlluzion
+http://ost.mymagic.tv/uX2hkL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjEvcnVzX2lsbHV6aW9uX2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI1NzIiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcnVzX2lsbHV6aW9/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinokomedia
+http://ost.mymagic.tv/2aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjEzOCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva29tZWRpYV9hcy9/video.m3u8
+#EXTINF:-1 group-title="Rus",KATV
+http://fcpkjln3.lunexas.top/iptv/WEALRY5P4CFLY4/16042/index.m3u8
+#EXTINF:-1 group-title="Sinema",TR : Proturk LOCA 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189127
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/4b5huwxzCeL.png" group-title="Türk Serialları 7/24",AKASYA DURAĞI TV
+https://canli-tv.ismayilbaba611.workers.dev/stream.m3u8
+#EXTINF:-1 group-title="Rus",Sony-Tv
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTQwIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc2V0X3J1X2FzL3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Nst Tv
+http://ost.mymagic.tv/vLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjEvbnN0X2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxNDEiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbnN0X2xvL3ZpZGV/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinouzhas
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2MS9raW5veXphc19oZF9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMzAyIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub3l6YXNfaGQ/video.m3u8
+#EXTINF:-1 group-title="Rus",shokiruyushchee-HD
+http://ost.mymagic.tv/oZF9hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYzL2tpbm9wb2thejFfaGRfbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjE5NSIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub3Bva2F6MV9/video.m3u8
+#EXTINF:-1 group-title="Rus",Scream Tv
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNjUxIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc3ViYm90YV8yL3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Shot Tv
+http://ost.mymagic.tv/zL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTIyIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvRWdvaXN0X1RWX2F/video.m3u8
+#EXTINF:-1 group-title="Rus",Trash Tv
+http://ost.mymagic.tv/ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI2MDYiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdHJhc2gvdmlkZW8/video.m3u8
+#EXTINF:-1 group-title="Rus",Fox Tv
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTQyIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZm94X2hpX2FzL3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Foxlife Tv
+http://ost.mymagic.tv/fYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxNDMiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZm94X2xpZmVfaGl/video.m3u8
+#EXTINF:-1 group-title="Rus",Sony-Scifi
+http://ost.mymagic.tv/oaV9hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnY0L3Nvbnlfc2NpZmlfbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjE0NiIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc29ueV9zY2lmaV9/video.m3u8
+#EXTINF:-1 group-title="Rus",Tvxxi
+http://ost.mymagic.tv/zL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMveHhpX3R2X2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxNDciLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMveHhpX3R2X2hpX2F/video.m3u8
+#EXTINF:-1 group-title="Rus",Evrokino
+http://ost.mymagic.tv/udXNfbG8vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2My9ldXJva2lub19ib251c19sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTQ4IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZXVyb2tpbm9fYm9/video.m3u8
+#EXTINF:-1 group-title="Rus",Domkino
+http://ost.mymagic.tv/fYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi9kb21fa2lub19sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTUwIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZG9tX2tpbm9faGl/video.m3u8
+#EXTINF:-1 group-title="Rus",Domkino Premium
+http://ost.mymagic.tv/lbWl1bS92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYyL2RvbV9raW5vX3ByZW1pdW0vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjYxIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZG9tX2tpbm9fcHJ/video.m3u8
+#EXTINF:-1 group-title="Rus",İndiyskoe-Kino
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxNDkiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvaW5kaWFfaGlfYXM/video.m3u8
+#EXTINF:-1 group-title="Rus",Lubimoe Kino
+http://ost.mymagic.tv/vZS92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjI5MyIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbmFzaGVfbHViaW1/video.m3u8
+#EXTINF:-1 group-title="Rus",Mir Seriala
+http://ost.mymagic.tv/ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI3MTYiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvTUNfYXMvdmlkZW8/video.m3u8
+#EXTINF:-1 group-title="Rus",Kino Seriala
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxNTQiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbW5vZ29fdHZfYXM/video.m3u8
+#EXTINF:-1 group-title="Rus",Russky-Bestseller
+http://ost.mymagic.tv/lcl9sby92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYxL3J1c19iZXNjaGVsZXJfbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjI1MCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcnVzX2Jlc2NoZWx/video.m3u8
+#EXTINF:-1 group-title="Rus",Russky-Roman
+http://ost.mymagic.tv/vL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjUvcnVzX3JvbWFuX2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxNTYiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcnVzX3JvbWFuX2x/video.m3u8
+#EXTINF:-1 group-title="Rus",Russky -Detektiv
+http://ost.mymagic.tv/2X2xvL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjUvcnVzX2RldGVrdGl2X2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIyMDIiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcnVzX2RldGVrdGl/video.m3u8
+#EXTINF:-1 group-title="Rus",Russkaya-Komedia
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2My9ydXNfa29tZWRpYS92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMzk3IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcnVzX2tvbWVkaWE/video.m3u8
+#EXTINF:-1 group-title="Rus",Tv-Rus
+http://ost.mymagic.tv/kZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI0MzUiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdHZydXNfbG8vdml/video.m3u8
+#EXTINF:-1 group-title="Rus",Tochka -Tv
+http://ost.mymagic.tv/ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI3MTQiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcjFfbG8vdmlkZW8/video.m3u8
+#EXTINF:-1 group-title="Rus",Pobeda Tv
+http://ost.mymagic.tv/vLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjUvcG9iZWRhL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIzMTYiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcG9iZWRhL3ZpZGV/video.m3u8
+#EXTINF:-1 group-title="Rus",Denpobedy
+http://ost.mymagic.tv/2aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjE3OSIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZGVuX3BvYmVkaS9/video.m3u8
+#EXTINF:-1 group-title="Rus",Vip Megahit
+http://ost.mymagic.tv/oaXRfaGkvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2NS90djEwMDBfbWVnYWhpdF9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTY2IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdHYxMDAwX21lZ2F/video.m3u8
+#EXTINF:-1 group-title="Rus",Vip Comedy
+http://ost.mymagic.tv/keV9oaV9hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnY1L3R2MTAwMF9jb21lZHlfbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjE2NyIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdHYxMDAwX2NvbWV/video.m3u8
+#EXTINF:-1 group-title="Rus",Vip-Premiere
+http://ost.mymagic.tv/pdW1faGlfYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi90djEwMDBfcHJlbWl1bV9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTY5IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdHYxMDAwX3ByZW1/video.m3u8
+#EXTINF:-1 group-title="Rus",Viju-tv1000-novella
+http://ost.mymagic.tv/fYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI0MyIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvMjIybWFpbGlrdHZ/video.m3u8
+#EXTINF:-1 group-title="Rus",Vip Serial
+http://ost.mymagic.tv/oZC92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjQ4OSIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdmlwX3NlcmlhbF9/video.m3u8
+#EXTINF:-1 group-title="Rus",Komedijnoe-Hd
+http://ost.mymagic.tv/oZF9hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYzL2tpbm9wb2thejJfaGRfbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjE5NyIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub3Bva2F6Ml9/video.m3u8
+#EXTINF:-1 group-title="Rus",Kamedi
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNTUzIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2FtZWRpX2hkL3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinopokaz
+http://ost.mymagic.tv/kL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNjA5IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub3Bva2F6X2h/video.m3u8
+#EXTINF:-1 group-title="Rus",Nash-Kinopokaz
+http://ost.mymagic.tv/faGQvbXBlZ3RzP3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjU3NCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzg5LjE4Ny4xNjkuODE6ODA4MC9uYXNoX2tpbm9wb2thel9mdWx
+#EXTINF:-1 group-title="Rus",Blokbaster HD
+http://ost.mymagic.tv/0cz90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI1ODIiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzg5LjE4Ny4xNjkuODE6ODA4MC9ibG9rYmFzdGVyX2hkL21wZWd
+#EXTINF:-1 group-title="Rus",Premialnoe -Hd
+http://ost.mymagic.tv/faGRfaGkvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi9raW5vcHJlbWl1bV9oZF9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMjAzIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub3ByZW1pdW1/video.m3u8
+#EXTINF:-1 group-title="Rus",Ostroisuzhetnoe-Hd
+http://ost.mymagic.tv/vZV9oZF9oaS92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYyL29zdHJvc3V6ZXRub2VfaGRfbG8vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjIwNSIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvb3N0cm9zdXpldG5/video.m3u8
+#EXTINF:-1 group-title="Rus",Dushevnoe
+http://ost.mymagic.tv/fbG8vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi9zZW1laW5vZV9oZF9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMjA2IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc2VtZWlub2VfaGR/video.m3u8
+#EXTINF:-1 group-title="Rus",Nashehd
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImEiOiJodHRwOi8vMTY5LjE1MC4yMDYuMTI5OjgwODAvc3J2Mi9uYXNoZV9oZF9sby92aWRlby10aW1lc2hpZnRfYWJzLVt0aW1lX3N0YXJ0XS5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dW2N1cnJfdGltZV0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMjA0IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbmFzaGVfaGRfaGk/video.m3u8
+#EXTINF:-1 group-title="Rus",Pro lyubov
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNTY2IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcHJvX2x1Ym92L3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Nashe-Lubimoe
+http://ost.mymagic.tv/vZV9oZC92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjkwIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbmFzaGVfbHViaW1/video.m3u8
+#EXTINF:-1 group-title="Rus",Mosfilm
+http://ost.mymagic.tv/lby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYxL21vc2ZpbG0vdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjY2NCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbW9zZmlsbS92aWR/video.m3u8
+#EXTINF:-1 group-title="Rus",Amedia1
+http://ost.mymagic.tv/fYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxNzUiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvYW1lZGlhXzFfaGl/video.m3u8
+#EXTINF:-1 group-title="Rus",Amedia2
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI0MiIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvQU1FRElBXzJfYXM/video.m3u8
+#EXTINF:-1 group-title="Rus",Amedia Premium
+http://ost.mymagic.tv/faGRfaGlfYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxNzciLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvYW1lZGlhX3ByZW1/video.m3u8
+#EXTINF:-1 group-title="Rus",Amedia Hit
+http://ost.mymagic.tv/hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjYxNCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvYW1lZGlhX2hpdF9/video.m3u8
+#EXTINF:-1 group-title="Rus",Start Air
+http://ost.mymagic.tv/kZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI4MjEiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc3Rhcl9haXIvdml/video.m3u8
+#EXTINF:-1 group-title="Rus",Start World
+http://ost.mymagic.tv/oYW5uZWxfaGRfbG8vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxODEiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcGFyYW1vdW50X2N/video.m3u8
+#EXTINF:-1 group-title="Rus",Star Family
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNDIyIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcGVydl9hdXRvL3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Star Cinema
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI1OTQiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc3Rhcl9zaW5lbWE/video.m3u8
+#EXTINF:-1 group-title="Rus",Filmbox-ru
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI1OTYiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZmlsbV9ib3hfdWE/video.m3u8
+#EXTINF:-1 group-title="Rus",Romantichnoe Hd
+http://ost.mymagic.tv/oYW5uZWwvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIzNzAiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcGFyYW1vdW50X2N/video.m3u8
+#EXTINF:-1 group-title="Rus",Sony-Turbo
+http://ost.mymagic.tv/oaV9hcy92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjE3OCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc29ueV90dXJib19/video.m3u8
+#EXTINF:-1 group-title="Rus",Hollywood Hd
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNDgiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWdtX2hkX2FzL3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Muzhskoe-Kino
+http://ost.mymagic.tv/2X2FzL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjUvaW50ZXJlc25vZXR2L3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI1NzMiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvaW50ZXJlc25vZXR/video.m3u8
+#EXTINF:-1 group-title="Rus",Kino Tv
+http://ost.mymagic.tv/2aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwiYSI6Imh0dHA6Ly8xNjkuMTUwLjIwNi4xMjk6ODA4MC9zcnYyL2tpbm9fdHZfaGQvdmlkZW8tdGltZXNoaWZ0X2Ficy1bdGltZV9zdGFydF0ubTN1OD90b2tlbj1bc3RiX3Rva2VuXVtjdXJyX3RpbWVdIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjMwMCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub190dl9oZC9/video.m3u8
+#EXTINF:-1 group-title="Rus",Ultra Hd Cinema
+http://ost.mymagic.tv/4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjgzIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvMC92aWRlby5tM3U/video.m3u8
+#EXTINF:-1 group-title="Rus",Cinema
+http://ost.mymagic.tv/lZ3RzP3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjU1NCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE4NS4xNTIuNjUuMTY2OjgwODAvYmVsYXJ1c19jaW5lbWEvbXB
+#EXTINF:-1 group-title="Rus",Super
+http://ost.mymagic.tv/ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIzOTYiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc3VwZXIvdmlkZW8/video.m3u8
+#EXTINF:-1 group-title="Rus",Khit-Hd
+http://ost.mymagic.tv/vLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNTQ2IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvaGl0X2hkL3ZpZGV/video.m3u8
+#EXTINF:-1 group-title="Rus",Sapfir
+http://ost.mymagic.tv/2aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjU1OCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc2VyZWFsX3VoZC9/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinoliving
+http://ost.mymagic.tv/2aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjQ4NyIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZ2xvYmFsc3Rhci9/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinojam1
+http://ost.mymagic.tv/lby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjkzMCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub2phbS92aWR/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinojam2
+http://ost.mymagic.tv/kZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI5MzEiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lub2phbTIvdml/video.m3u8
+#EXTINF:-1 group-title="Rus",Kion Xit
+http://ost.mymagic.tv/kZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI5MjQiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva2lvbl9oaXQvdml/video.m3u8
+#EXTINF:-1 group-title="Rus",Lavstori
+http://ost.mymagic.tv/2b2lfdWFfYXMvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIyNDQiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcGVydmlpX2RlbG9/video.m3u8
+#EXTINF:-1 group-title="Rus",Patriot
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiODM1IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbmxvX3VhX2FzL3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Rus Tv
+http://ost.mymagic.tv/2aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjEzOTQiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvTUNNX1BPUF9hcy9/video.m3u8
+#EXTINF:-1 group-title="Rus",Vhska-Serial
+http://ost.mymagic.tv/lL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiOTc5IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvMV9tYWVzdHJvX2d/video.m3u8
+#EXTINF:-1 group-title="Rus",Feniks-Plus-Kino
+http://ost.mymagic.tv/lbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI2MTciLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzg5LjE4Ny4xNjkuODE6ODA4MC9waGVuaWtzL21wZWd0cz90b2t
+#EXTINF:-1 group-title="Rus",Magic-vhs
+http://ost.mymagic.tv/pZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiOSIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfdmhzL3Z/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Karate
+http://ost.mymagic.tv/lL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNzAiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfa2FyYXR/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Komedy
+http://ost.mymagic.tv/5L3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiMTMyIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfY29tZWR/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Family
+http://ost.mymagic.tv/5L3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNTg4IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfZmFtaWx/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Horror
+http://ost.mymagic.tv/yL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNTg0IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfaG9ycm9/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Galaxy
+http://ost.mymagic.tv/5L3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNTg1IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfZ2FsYXh/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Thriller
+http://ost.mymagic.tv/sZXIvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI1ODciLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfdGhyaWx/video.m3u8
+#EXTINF:-1 group-title="Rus",Magicrussian9
+http://ost.mymagic.tv/hbi92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6Ijg2MiIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfcnVzc2l/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Action
+http://ost.mymagic.tv/uL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNTg2IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfYWN0aW9/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Love
+http://ost.mymagic.tv/2aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjU5MCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfbG92ZS9/video.m3u8
+#EXTINF:-1 group-title="Rus",Magic Premiere
+http://ost.mymagic.tv/2aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6IjgyOSIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfcHJlbS9/video.m3u8
+#EXTINF:-1 group-title="Rus",Magicadventura-1
+http://ost.mymagic.tv/0dXJlL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiOTMyIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbWFnaWNfYWR2ZW5/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman
+http://ost.mymagic.tv/lby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6Ijg0OCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hbi92aWR/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman Uzhasy
+http://ost.mymagic.tv/zaS92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6Ijg1MCIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hbl91amF/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman Katastrofy
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI4NTQiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hbl9rYXQ/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman Action
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI4NDkiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hbl9hY3Q/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman Comedy
+http://ost.mymagic.tv/lZHkvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI4NTYiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hbl9jb21/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman Top
+http://ost.mymagic.tv/vdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI4NTUiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hbl90b3A/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman thriller
+http://ost.mymagic.tv/sbGVyL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiODU4IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hX3Rocml/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman Melodrama
+http://ost.mymagic.tv/kcmFtYS92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6Ijg1NyIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hX21lbG9/video.m3u8
+#EXTINF:-1 group-title="Rus",Cineman Rukino
+http://ost.mymagic.tv/uby92aWRlby5tM3U4P3Rva2VuPVtzdGJfdG9rZW5dIiwibCI6IjRkMDFlMDczIiwicCI6ImZmZDIzZTdmIiwiYyI6Ijg1OSIsInQiOiIyMDIyYjY1NzZhNjVjNDBlZGU0MmE3ZDQ5NDFiNTQ3MSIsImQiOiI1MzY2MTU4IiwiciI6IjI0Mzk3In0eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvY2luZW1hX3J1a2l/video.m3u8
+#EXTINF:-1 group-title="Rus",Kriminalnoe-Hd
+http://ost.mymagic.tv/kZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI5MjMiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMva3JpbWluYWwvdml/video.m3u8
+#EXTINF:-1 group-title="Rus",Bolt Tv
+http://ost.mymagic.tv/fdWEvdmlkZW8ubTN1OD90b2tlbj1bc3RiX3Rva2VuXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxMDAiLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvdXZpbGlyX21vZGF/video.m3u8
+#EXTINF:-1 group-title="Rus",4k Ruskino
+http://ost.mymagic.tv/yL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNzY0IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvc3BvcnNtYXJ0X3R/video.m3u8
+#EXTINF:-1 group-title="Rus",Kinokult
+http://ost.mymagic.tv/yL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJsIjoiNGQwMWUwNzMiLCJwIjoiZmZkMjNlN2YiLCJjIjoiNzY3IiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvZXVyb3Nwb3J0X3R/video.m3u8
+#EXTINF:-1 group-title="Rus",Pervy
+http://ost.mymagic.tv/pL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjUvcGVydnlpX2hkX2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIxIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcGVydnlpX2hkX2h/video.m3u8
+#EXTINF:-1 group-title="Rus",Rossia 1
+http://ost.mymagic.tv/pL3ZpZGVvLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjUvcnVzc2lhX2hkX2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiIyIiwidCI6IjIwMjJiNjU3NmE2NWM0MGVkZTQyYTdkNDk0MWI1NDcxIiwiZCI6IjUzNjYxNTgiLCJyIjoiMjQzOTcifQeyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvcnVzc2lhX2hkX2h/video.m3u8
+#EXTINF:-1 group-title="Rus",Ntv
+http://ost.mymagic.tv/vLm0zdTg_dG9rZW49W3N0Yl90b2tlbl0iLCJhIjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjUvbnR2X2hkX2xvL3ZpZGVvLXRpbWVzaGlmdF9hYnMtW3RpbWVfc3RhcnRdLm0zdTg_dG9rZW49W3N0Yl90b2tlbl1bY3Vycl90aW1lXSIsImwiOiI0ZDAxZTA3MyIsInAiOiJmZmQyM2U3ZiIsImMiOiI0NjciLCJ0IjoiMjAyMmI2NTc2YTY1YzQwZWRlNDJhN2Q0OTQxYjU0NzEiLCJkIjoiNTM2NjE1OCIsInIiOiIyNDM5NyJ9eyJ1IjoiaHR0cDovLzE2OS4xNTAuMjA2LjEyOTo4MDgwL3NydjMvbnR2X2hkL3ZpZGV/video.m3u8
 
