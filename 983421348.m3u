@@ -102,7 +102,7 @@ https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Sport Tv
 http://vadim.megogo.xyz/iptv/P5AREPVG62AQYAZFWGCL79YP/31926/index.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT1.png" group-title="Türk",TRT 1 HD
-http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/109346.ts
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/94062
 #EXTINF:-1 group-title="Türk",TRT Türk
 http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/109346.ts
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Kanal7.png" group-title="Türk",KANAL 7 HD
