@@ -31,9 +31,9 @@ http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/32205/index.m3u8
 https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-bueherde.m3u8
 #EXTINF:-1 group-title="Azərbaycan",AZBRAIN CİNEMA
 http://80.69.59.104:8090/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/uz2h7i73.png" group-title="AZERBAYCAN KANALLARI",KİNO XİT AZERBAYCAN
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/uz2h7i73.png" group-title="Azərbaycan",KİNO XİT Azərbaycan
 https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mDg57Tk7/37923086-ico.png" group-title="AZERBAYCAN KANALLARI",ATV CİNEMA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mDg57Tk7/37923086-ico.png" group-title="Azərbaycan",ATV CİNEMA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZEEDV4QP6HVZU3YXP49H3ECB/2120/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Arb Günəş
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/HYFT9KYHFQG2S4/2189/index.m3u8
@@ -59,7 +59,7 @@ http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632449
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/480p/480p.m3u8
 #EXTINF:-1 group-title="Azərbaycan",EL TV
 http://85.132.53.162:1935/live/eltv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/b/b9/20120505182024%21Show_Plus_logosu.png" group-title="AZERBAYCAN KANALLARI",SHOW PLUS
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/b/b9/20120505182024%21Show_Plus_logosu.png" group-title="Azərbaycan",SHOW PLUS
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 group-title="Azərbaycan",SİMVOL TV
 https://ip100.radyotelekomtv.com:3274/hybrid/play.m3u8
