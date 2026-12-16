@@ -1,1 +1,1436 @@
+#EXTM3U
+#EXTINF:-1 group-title="Azərbaycan",AZTV1
+http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/32205/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",AZAD AZERBAYCAN TV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Xəzər Tv
+https://sunar.impresents.workers.dev/xezertv
+#EXTINF:-1 group-title="Azərbaycan",İctimai Tv HD
+https://sunar.impresents.workers.dev/itv
+#EXTINF:-1 group-title="Azərbaycan",Arb Tv
+https://sunar.impresents.workers.dev/arb
+#EXTINF:-1 group-title="Azərbaycan",Space Tv
+https://sunar.impresents.workers.dev/spacetv
+#EXTINF:-1 group-title="Azərbaycan",Baku Tv Xəbər
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Arb24 Xəbər
+https://sunar.impresents.workers.dev/arb24
+#EXTINF:-1 group-title="Azərbaycan",Real Tv
+https://sunar.impresents.workers.dev/realtv
+#EXTINF:-1 tvg-id="APA TV" group-title="Azərbaycan",APA Tv Xəbər
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Kanal S ( Şəki )
+https://sunar.impresents.workers.dev/kanals
+#EXTINF:-1 group-title="Azərbaycan",MTV Azərbaycan
+https://sunar.impresents.workers.dev/myztv
+#EXTINF:-1 group-title="Azərbaycan",Dunya TV
+https://stream.dunyatv.az/live/dunyatv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Medeniyyet Tv
+http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/2197/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Bu Şəhərdə
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-bueherde.m3u8
+#EXTINF:-1 group-title="Azərbaycan",AZBRAIN CİNEMA
+http://80.69.59.104:8090/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/uz2h7i73.png" group-title="Azərbaycan",KİNO XİT AZERBAYCAN
+https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mDg57Tk7/37923086-ico.png" group-title="Azərbaycan",ATV CİNEMA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZEEDV4QP6HVZU3YXP49H3ECB/2120/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Arb Günəş
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/HYFT9KYHFQG2S4/2189/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",LİVE TV
+https://tv.mobyservice.ru/livetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Azərbaycan",BTV Xəbər
+https://btvxeber.com/hls/live/main_stream.m3u8?cookieCheck=1
+#EXTINF:-1 group-title="Azərbaycan",Naxçıvan Tv
+ua101.online24.pm:8222/51709/video.m3u8?token=30D133D6BE6A09A
+#EXTINF:-1 group-title="Azərbaycan",TV1
+https://gw1.srtstream.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
+#EXTINF:-1 group-title="Film",Sirius City Tv
+https://catcast.ismailturret.workers.dev/https://catcast.tv/sirius-citytv.m3u8
+#EXTINF:-1 group-title="Film",Sirius_klassika_tv
+https://catcast.ismailturret.workers.dev/https://catcast.tv/sirius_klassika_tv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC Azerbaijan
+http://fcpkjln3.lunexas.top/iptv/WEALRY5P4CFLY4/2196/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",FTV
+http://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/wmtts1ky.png" group-title="Azərbaycan",TV36
+https://zemmedya.online/tv36/hls/yayin/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Şirvan Tv
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632449
+#EXTINF:-1 group-title="Azərbaycan",AYAZ TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/480p/480p.m3u8
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/b/b9/20120505182024%21Show_Plus_logosu.png" group-title="Azərbaycan",SHOW PLUS
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 group-title="Azərbaycan",SİMVOL TV
+https://ip100.radyotelekomtv.com:3274/hybrid/play.m3u8
+#EXTINF:-1 group-title="Musiqi",MAHNI TV
+https://mahnitvonline.xyz/mahnitv/index.m3u8
+#EXTINF:-1 group-title="Belgesel",ALVIN OVCU TV
+https://catcast.ismailturret.workers.dev/AlvinOvcu.m3u8
+#EXTINF:-1 group-title="Musiqi",Bayzan Music
+https://catcast.ismailturret.workers.dev/bayzan-music.m3u8
+#EXTINF:-1 group-title="Azərbaycan",GUNAZ TV
+https://ua101.online24.pm:8443/415/video.m3u8?token=30D133D6BE6A09A
+#EXTINF:-1 group-title="Azərbaycan",Music Azerbaijan Pop
+http://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
+#EXTINF:-1 group-title="Musiqi",Ulduz Tv
+https://catcast.ismailturret.workers.dev/ulduz-tv.m3u8
+#EXTINF:-1 group-title="Musiqi",Kanal 65
+https://catcast.ismailturret.workers.dev/https://catcast.tv/kanal65.m3u8
+#EXTINF:-1 group-title="Musiqi",Now-music
+https://catcast.ismailturret.workers.dev/https://catcast.tv/now-music.m3u8
+#EXTINF:-1 tvg-id="Kapaz TV" group-title="Musiqi",Kəpəz TV
+http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:-1 tvg-name="RIHAT MUSIC TV HD" group-title="Musiqi",RIHAT MUSIC TV HD
+https://catcast.ismailturret.workers.dev/rihattv.m3u8
+#EXTINF:-1 group-title="Musiqi",MAX TV
+https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azstar Tv
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632408
+#EXTINF:-1 group-title="Musiqi",VOSTOK TV
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 group-title="Musiqi",ELAMUSIC
+https://catcast.ismailturret.workers.dev/elamusic.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İdman Tv
+http://bigbosstv.live/live:iptvtree/DNKIsU0W6VIFxhzW/34969
+#EXTINF:-1 group-title="Azərbaycan",CBC Sport
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT1.png" group-title="Türk",TRT 1 HD
+http://frido1.live:8080/live/HasanE6r7N/Ly4wUqz9/422247.ts
+#EXTINF:-1 group-title="Türk",TRT Türk
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/109346.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Kanal7.png" group-title="Türk",KANAL 7 HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94082.ts
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-name="KANAL 7 Avrupa TR" tvg-logo="https://picon-13398.kxcdn.com/kanal7avrupatr.jpg" group-title="Türk",KANAL 7 AVRUPA HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94083.ts
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Belgesel",TRT BELGESEL
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:CF:20:DE&stream=834948&extension=ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Atv.png" group-title="Türk",ATV HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94068.ts
+#EXTINF:-1 group-title="Türk",Euro D
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94096.ts
+#EXTINF:-1 group-title="Türk",Atv Avrupa
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94094.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/A2.png" group-title="Türk",A2 HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 group-title="Türk",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
+#EXTINF:-1 group-title="Türk",Şaban Tv 9
+http://cineplus-yesilcam.supersatadmin.workers.dev/cineplusyesilcam.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/showtv.png" group-title="Türk",SHOW TV
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94066.ts
+#EXTINF:-1 group-title="Türk",ShowTürk HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94092.ts
+#EXTINF:-1 group-title="Türk",Showmax
+http://frido1.live:8080/live/HasanE6r7N/Ly4wUqz9/422213.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/FOXTV.png" group-title="Türk",NOW TV
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94076.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/KanalD.png" group-title="Türk",KANAL D
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94070.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/startv.png" group-title="Türk",STAR TV HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94072.ts
+#EXTINF:1 tvg-id="birtv.tr" tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/logo_293.png?v=9" group-title="Türk",Bİ KANAL
+https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
+#EXTINF:-1 group-title="Türk",EURO STAR
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94095.ts
+#EXTINF:-1 tvg-name="TABII TV" tvg-logo="https://logolarimiz.com/logo/Turkiye/Tabii.png" group-title="Türk",TABII TV
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/655171.ts
+#EXTINF:-1 group-title="Türk",360 HD
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/BeyazTV.png" group-title="Türk",BEYAZ TV HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94080.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TRT2.png" group-title="Türk",TRT 2
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94063.ts
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Teve2_logo.png" group-title="Türk",TEVE 2 HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94084.ts
+#EXTINF:-1 group-title="Türk",TRT Avaz
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94098.ts
+#EXTINF:-1 group-title="Türk",MC EU
+https://n2.burst.cdn.jetstre.am/session/450f4c594b612903b7d42d421fb93c21/sz/mceutv/wowza4/live/mc2/chunklist.m3u8
+#EXTINF:-1 group-title="Türk",Tv8 HD
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94074.ts
+#EXTINF:-1 group-title="Türk",Tv8.5
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94078.ts
+#EXTINF:-1 group-title="Türk",Tv 8 INT
+http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94097.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yeraltı
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438379.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 1
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/kurtlar-vadisi-pusu.m3u8
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 2
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimekurtlarvadisi.m3u8
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 3
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/459377.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 4
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438351.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 1-150 Bölüm
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/210324
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kurtlar Vadisi 151-300 Bölüm
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/210325
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/4b5huwxzCeL.png" group-title="Türk Serialları 7/24",AKASYA DURAĞI TV
+https://canli-tv.ismayilbaba611.workers.dev/stream.m3u8
+#EXTINF:-1 group-title="Türk Serialları 7/24",Adanalı
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/458875.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ezel
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438288.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Aliye
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438309.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Gönül Dağı
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546427
+#EXTINF:-1 group-title="Türk Serialları 7/24",Lale Devri
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546350
+#EXTINF:-1 group-title="Türk Serialları 7/24",Zərda
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438381.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Aşkı Memnu
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/458939.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Çiçek Taksı
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/459064.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Kırmızı Oda
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/460195.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Adını Feriha Koydum
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438308.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ezel 3
+https://rr5---sn-u0g3uxax3-txpl.googlevideo.com/videoplayback/id/eo76L8gueeU.1/itag/234/source/yt_live_broadcast/expire/1797007687/ei/59Qba9qKM5L0_NUP9cP_6A8/ip/2a00:1d35:9f22:fa00:fd83:fb67:37f5:18d/requiressl/yes/ratebypass/yes/live/1/goi/133/sgoap/gir%3Dyes%3Bitag%3D140/rqh/1/hls_chunk_host/rr5---sn-u0g3uxax3-txpl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyCjtqLuSoN7eqXsvTlsrqb0K0uz_2kvwZufooqrUt823URYobwItnidgCeldYOiizyWrg4xS-6sI/spc/nfZ8ZqjnrIZU3vK4xaw2qGJwqKUGymM6LxzjXljNq8Q1bfdPGqvVdODSpJWf/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2548125/met/1796986088,/mh/6L/mm/44/mn/sn-u0g3uxax3-txpl/ms/lva/mv/m/mvi/5/pl/40/rms/lva,lva/epbp/1/keepalive/yes/fexp/51565116/mt/1796985652/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,goi,sgoap,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgKOR92s5iArnmuwCxfQjUEuXF46gRoPHVwgemSXvfRx8CIQDOHsxfX6CZhEkgD5jzsiBRswQv_nF62SuQujuF1vpSOw%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgYNCSWBw2jdKeCy9wVr4YydTWWa8xVWwT0BkSVakEbIwCIGOz0zSMnzZTem8VJE4w34C0T1wKA1YTHAsIzl0AofEN/playlist/index.m3u8/sq/1987443/goap/lmt%3D2702/dur/5.000/file/seg.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Seksenler
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797007775/ei/P9Uba96NCaSAhc4P6bK2iQc/ip/2a00:1d35:9f22:fa00:fd83:fb67:37f5:18d/id/lf-YARLECuM.1/itag/270/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr5---sn-u0g3uxax3-txpl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyCiiVi-kqRP3O3cF6pguKaWdoLMYlCOk5MqzCBPh8xo1VAqEDk1tIeQyF7nn69e7AznPd1RoguRZ/spc/nfZ8ZqUYvFOTA1hQ4_uIxtFnMNS-Yiz-ScZgk6gZpEW-ul3-7WRatebHAazT/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2548125/met/1796986175,/mh/ua/mm/44/mn/sn-u0g3uxax3-txpl/ms/lva/mv/m/mvi/5/pl/40/rms/lva,lva/dover/13/pacing/0/epbp/1/short_key/1/keepalive/yes/fexp/51565116,52338435/mt/1796985652/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgRX4J-XPCOTHw2ScDa20OxVCzh_jKJgjV26ozp01ehmUCIQCTLK8vs-mBQ4H1jXku9PPEw2UbXtsrpfao_ra5C8lJvw%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgUiKOMmTD1Ff_95CRXJGD5N1j18eWjTzPEeqJIhJfTJ0CIQCq-cVOuz8YyX_qRrfnT41lBIZTl5fazyEzHqIS0YE3Zg%3D%3D/playlist/index.m3u8
+#EXTINF:-1 group-title="Türk Serialları 7/24",Taşacak Bu Deniz
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797007822/ei/btUba7zYCOv21PIP-c-PgQw/ip/2a00:1d35:9f22:fa00:fd83:fb67:37f5:18d/id/MVjIaSmOs3g.15/itag/270/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr6---sn-u0g3uxax3-txpl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyChy4-NyRTgOchj4IqfHb3n4i7G38Rrxk0_AdPxbvhy7Hy311ty7kGaCF5tejJzB7ZvsCCAysRbb/spc/nfZ8ZneZm-G5gWvPWLM_iyfEtcUQsvF6YtGR4yTFZfbt9ZexCIRWV_Yx9hki/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2523625/met/1796986222,/mh/fr/mm/44/mn/sn-u0g3uxax3-txpl/ms/lva/mv/m/mvi/6/pl/40/rms/lva,lva/dover/13/pacing/0/epbp/1/short_key/1/keepalive/yes/fexp/51565115/mt/1796985880/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAPQ1ckgaYiChHclq7PMVUaG18-4oLSU0ocRkbmijy0YTAiEAiGgJw7EX3lZ9azr4Gicurqkn_5s6aFZHNsNia5bR3iw%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAI7k1psUzEVpl_4YpLS5mFLr5Qw-0ImT509rn88myJe3AiBg4jngij5dBs8O62UbuRNA6FtluIexODmgqfbmMwdeFw%3D%3D/playlist/index.m3u8
+#EXTINF:-1 group-title="Türk Serialları 7/24",Binbir Gece
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438318.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Çiçek Taksi 2
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438323.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Çukur
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438325.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Dudaktan Kalbe
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438330.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Fatmagülün Suçu Ne
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438334.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Içerde
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438341.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Seksenler
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438364.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yaprak Dökümü
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438376.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ası
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546375
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ramo
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546266
+#EXTINF:-1 group-title="Türk Serialları 7/24",Içerde
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546311
+#EXTINF:-1 group-title="Türk Serialları 7/24",Siyah Beyaz Aşk
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546338
+#EXTINF:-1 group-title="Türk Serialları 7/24",Mahkum
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546351
+#EXTINF:-1 group-title="Türk Serialları 7/24",Sen Anlat Karadeniz
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546358
+#EXTINF:-1 group-title="Türk Serialları 7/24",Zumruduanka
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546383
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yabancı Damat
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546397
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yurek Çıkmazı
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546448
+#EXTINF:-1 group-title="Türk Serialları 7/24",Ezel 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546341
+#EXTINF:-1 group-title="Türk Serialları 7/24",Fatma Gülün Suçu Ne 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546301
+#EXTINF:-1 group-title="Türk Serialları 7/24",Balkan Ninnisi
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546388
+#EXTINF:-1 group-title="Türk Serialları 7/24",Binbir Gece 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/210323
+#EXTINF:-1 group-title="Türk Serialları 7/24",Arıza
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/210309
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yedi Güzel Adam
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438377.ts
+#EXTINF:-1 group-title="Türk Serialları 7/24",Bir Zamanlar Çukurova
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/546261
+#EXTINF:-1 group-title="Türk Serialları 7/24",Yedi Numara
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/438378.ts
+#EXTINF:-1 group-title="Sinema",Hababam Sınıfı
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/458713.ts
+#EXTINF:-1 group-title="Sinema",Kemal Sunal
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/458716.ts
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 1
+https://iptv.reeltu.com/vavoo?id=4275446197442fb43a2e5e
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 2
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-kemalsunal.m3u8
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 3
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playertest.m3u8
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 4
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-kemalsunal%203.m3u8
+#EXTINF:-1 tvg-id="KemalSunal1.tr" tvg-name="Kemal Sunal 1" group-title="Sinema",Kemal Sunal 5
+https://v2.catcast.tv/content/50433/seg-25528538-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="KemalSunal3.tr" tvg-name="Kemal Sunal 3" group-title="Sinema",Kemal Sunal 6
+https://v2.catcast.tv/content/50563/seg-25665470-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Sinema",TR :Kemal Sunal 7
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/9265
+#EXTINF:-1 group-title="Sinema",TR : Kemal Sunal 8
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189143
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 9
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112145
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 10
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112144
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 11
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112143
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 12
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112142
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 13
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112141
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 14
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112140
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 15
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112139
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 16
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112138
+#EXTINF:-1 group-title="Sinema",Kemal Sunal 17
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112137
+#EXTINF:-1 group-title="Film",Hind_Filmleri-2
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-2.m3u8
+#EXTINF:-1 group-title="Film",Hind _Filmleri-3
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-3.m3u8
+#EXTINF:-1 group-title="Film",Hind_Filmleri-4
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-4.m3u8
+#EXTINF:-1 group-title="Film",Hind_Filmleri-5
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-5.m3u8
+#EXTINF:-1 group-title="Film",Hind_Filmleri-6
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-6.m3u8
+#EXTINF:-1 group-title="Film",Hind_Filmleri-7
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-hind_filmleri-7.m3u8
+#EXTINF:-1 group-title="Türk",Tivi6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 group-title="Belgesel",Yaban Hayatı
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/yaban-hayat.m3u8
+#EXTINF:-1 group-title="Türk",TYT Türk
+http://bigbosstv.live/live:iptvtree/DNKIsU0W6VIFxhzW/662259
+#EXTINF:-1 tvg-name="RIHAT TV HD" group-title="Türk",RIHAT TV HD
+https://cdn4.yayin.com.tr/rihattv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",TV41
+http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/6752/index.m3u8
+#EXTINF:-1 group-title="Türk",KANAL AVRUPA
+https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v2a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",İSVİÇRE TV
+https://i41.ozelip.com:3269/hybrid/play.m3u8
+#EXTINF:-1 group-title="Türk",CENNETMAHELLESİ
+https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
+#EXTINF:-1 group-title="Türk",Patı Tv
+http://45.88.139.156/d/live/out.m3u8
+#EXTINF:-1 group-title="Türk",Cine5tv
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",Cine1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
+#EXTINF:-1 group-title="Türk",Zem Tv
+http://45.158.14.16/ZemTv/live/index.m3u8
+#EXTINF:-1 group-title="Türk",TVB TV
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+#EXTINF:-1 group-title="Belgesel",Yaban Tv
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/676681
+#EXTINF:-1 group-title="Türk",Rizetürk tv
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ce0fw23r.png" group-title="Sinema",F SİNEMA
+https://btc.zemmedya.online/hls/yayin/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/kfv7whsz.png" group-title="Sinema",MYWAY TV
+http://45.88.139.140/d/live/out.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/kb7vlutw.png" group-title="Sinema",MYWAY TV 2
+http://45.88.139.156/d/live/out.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/adxuo3wb.png" group-title="Sinema",FİX TV
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/e4r6avae.png" group-title="Sinema",YANSIMA NOSTALJİ TV
+https://catcast.ismailturret.workers.dev/54233.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ytrbsc7r.png" group-title="Sinema",SÜPER STAR 1
+https://supermedya.grubu.workers.dev/super_star1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ehe7qc0u.png" group-title="Sinema",SÜPER STAR 2
+https://supermedya.grubu.workers.dev/super_star2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/444was1x.png" group-title="Sinema",SÜPER STAR 3
+https://supermedya.grubu.workers.dev/super_star3/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/2w6aafje.png" group-title="Sinema",TELE 19
+https://supermedya.grubu.workers.dev/tele19/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/nhkwmrjm.png" group-title="Sinema",TUVANA TV
+https://ip100.radyotelekomtv.com:3730/stream/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Sirius Tv
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
+#EXTINF:-1 group-title="Belgesel",mister bean
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/cb573e1f796c618984cb3c66cef94282f3601ef24833ca3571ab528709984d3ff9cfeec0f34bf1695a8d0bd8335e3e54546f9a048b7d05cfc37ba90735611f7692ceaf2d8c9c145ab38d0d2f2be2787c2dc42a2d0cff4008bbc8204aef1caf7c1711e90064573cffd2639f0731e51bde464d03bfdc9e3868576a45af5f72dda27f1e58bf7ff6a818d198f99fcf348368f532d3ed6df8d98544ec12dd339b3aa7ba96f7a00f8198917da851a218005a1451bacf2add9913e78ce80943fc7b4b174b0106c2596dc68be085dad4167ec5dc00f56dc8442bdbd266/154/426x240_411840/index.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-2
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-2.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-3
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-3.m3u8
+#EXTINF:-1 group-title="Belgesel",turk tv film
+https://catcast.ismailturret.workers.dev/turkuzplay1.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-4
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-4.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-5
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-5.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-6
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-6.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-8
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-8.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-9
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-9.m3u8
+#EXTINF:-1 group-title="Film",Aze_Dublaj-10
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-aze_dublaj-10.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action 3
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-action3.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action 5
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-action5.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action 2
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema-acsion2.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Premium 6
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercinema_premium-6.m3u8
+#EXTINF:-1 group-title="Film",Player Komedi Azfilm
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-azfilm.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerc%C4%B1nema.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Tamaşa Tv
+https://catcast.ismailturret.workers.dev/https://catcast.tv/sirius-tamasatv.m3u8
+#EXTINF:-1 group-title="Film",Player Cinema Action 6
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playercnema-action6.m3u8
+#EXTINF:-1 group-title="Sinema",Ferdi Tayfur
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112155
+#EXTINF:-1 group-title="Sinema",Orhan Gencebay
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112152
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 1
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112116
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112115
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokagi 3
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112114
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 4
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112113
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 5
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112112
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 6
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112111
+#EXTINF:-1 group-title="Sinema",Yeşilcam Sokağı 7
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112110
+#EXTINF:-1 group-title="Sinema",Türkan Şoray 1
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112163
+#EXTINF:-1 group-title="Sinema",Türkan Şoray 3
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112162
+#EXTINF:-1 group-title="Sinema",Türkan Şoray 3
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112161
+#EXTINF:-1 group-title="Sinema",F Sinema
+https://btc.zemmedya.online/hls/yayin/index.m3u8
+#EXTINF:-1 group-title="Sinema",Zeki-Metin 1
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112148
+#EXTINF:-1 group-title="Sinema",Zeki-Metin 2
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/1112147
+#EXTINF:-1 group-title="Türk",Sdmtv
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",Kanal 12
+https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DzzJd0Qr/38904549-ico.png9UGgFInzE4KHqOcjJQHO2EWKKhnBlvuTaHAqn1nhhVoZF7MJYaxckogLRmhGotCpmm2uV0I1WeoP-xEILtOrcF12Kg0AoHQ1xY1ua_eODHWt77RCUQPBNgVQ&h=AUBp3I6aimqrbJmDE54f07EAcVCg54YluGN3wdUTEn9UGgFInzE4KHqOcjJQHO2EWKKhnBlvuTaHAqn1nhhVoZF7MJYaxckogLRmhGotCpmm2uV0I1WeoP-xEILtOrcF12Kg0AoHQ1xY1ua_eODHWt77RCUQPBNgVQ&h=AUBp3I6aimqrbJmDE54f07EAcVCg54YluGN3wdUTEn9UGgFInzE4KHqOcjJQHO2EWKKhnBlvuTaHAqn1nhhVoZF7MJYaxckogLRmhGotCpmm2uV0I1WeoP-xEILtOrcF12Kg0AoHQ1xY1ua_eODHWt77RCUQPBNgVQ" group-title="Musiqi",RİTİM TV
+https://ritimtv.ozelip.com:3632/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/x8z2xws1.png" group-title="Musiqi",DAMAR TÜRK TV
+https://stream.yayintescil.com:3183/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/aSpDT9u.png" group-title="Musiqi",TELEVOLE TV
+https://host.onlineradyotv.net:8081/televolemagazin/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNnv6d6Q/38883719-ico.png" group-title="Musiqi",SUPER TV
+http://iptv.supertv.ro:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zXcHZ1Jd/images-removebg-preview-(2).png" group-title="Musiqi",NR1 AŞK
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18f9c54e6.smil/chunklist_b400000.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MH5QV7mh/raptv-removebg-preview.png" group-title="Musiqi",NR1 RAP
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/9QF88tcF/Ih-N3v0s7-400x400-removebg-preview.png" group-title="Musiqi",NR1 TÜRK TV
+https://number1.radyotvonline.net/hls/play/number1_turk_tv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/CxKKHJf8/37859459-ico.png" group-title="Musiqi",POWER SLOW
+https://listen.powerapp.com.tr/pturkslow/slow.smil/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Xvr23jZP/Powerturk-TV-logosu.png" group-title="Musiqi",POWER TÜRK
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist_b7596000_sltur.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/02k5PZZg/37859466-ico.png" group-title="Musiqi",POWER TÜRK TAPTAZE
+https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/g2wW27Zt/37859485-ico.png" group-title="Musiqi",POWER TÜRK AKUSTİK
+https://listen.powerapp.com.tr/pturkakustik/akustik.smil/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/aekfi1aq.png" group-title="Musiqi",TRT MÜZİK
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://ekintv.net/assets/images/logo.png" group-title="Musiqi",EKİNTÜRK
+https://ekintv.net/hls/ekintv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/027G2SSB/channels4-profile-removebg-preview-(3).png" group-title="Musiqi",CAN TEMPO TV
+https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/9XRKbx3H/37704636-ico.png" group-title="Musiqi",SLOW KARADENİZ TV
+https://yayin.slowkaradeniztv.com:3390/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Qx1SzwxJ/37830209-ico.png" group-title="Musiqi",TOP POP TV
+http://yayin.santraltr.com/hls/toppop.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3xw4G06r/37857476-ico.png" group-title="Musiqi",SILA TV
+https://yayin.santraltr.com/hls/silatv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTPqGYfQ/In-Shot-20260816-201324998.png" group-title="Musiqi",AVİVA TV
+https://yayin.santraltr.com/hls/vivatv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XJ6Ysr2y/37857489-ico.png" group-title="Musiqi",DOST MÜZİK TV
+http://yayin.santraltr.com/hls/dost.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TY81MNb0/In-Shot-20260817-104004416.png" group-title="Musiqi",DAMAR TV
+https://tvsms.club/tv.php?kanal=damar&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdMJmJ3L/In-Shot-20260817-104443075.png" group-title="Musiqi",ARABESK TV
+https://tvsms.club/tv.php?kanal=arabeskyeni&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/500YyH93/In-Shot-20260817-104821525.png" group-title="Musiqi",GÜÇLÜ TV
+https://tvsms.club/tv.php?kanal=zeynotv&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gkN0Xz5x/In-Shot-20260817-105421522.png" group-title="Musiqi",GENÇ SMS TV
+https://tvsms.club/tv.php?kanal=genctv&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNJrByRV/In-Shot-20260817-222454597.png" group-title="Musiqi",ROSA TV
+http://yayin.santraltr.com:80/hls/rosatv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wT8y785V/In-Shot-20260817-223255912.png" group-title="Musiqi",EZO TV
+https://tvsms.site/tvz.php?kanal=ezo&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FRTphFJt/In-Shot-20260817-223712033.png" group-title="Musiqi",ARMA TV
+http://tvsms.club/tvz.php?kanal=arma&file=.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/zbsfydwy.png" group-title="Musiqi",TVSMS
+https://yayin.santraltr.com/hls/tvsms.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YS96tskZ/37842453-ico.png" group-title="Musiqi",ERCİS TV
+https://ercistv.cdn-yayin.tr/ercistv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mgGcd6t5/37813414-ico.png" group-title="Musiqi",TE TV
+https://host.onlineradyotv.net:8081/tetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Musiqi",Itv Music uzbekistan
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632401
+#EXTINF:-1 group-title="Musiqi",Nef Tv
+http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632421
+#EXTINF:-1 group-title="Musiqi",Kralpop Tv
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/553919.ts
+#EXTINF:-1 group-title="Musiqi",Bayzan Hits
+https://catcast.ismailturret.workers.dev/bayzan-hits.m3u8
+#EXTINF:-1 group-title="Musiqi",Channel6 Tv
+https://cdn4.yayin.com.tr/channel6tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RZWRkPB9/37708269-ico.png" group-title="Musiqi",SU TV
+https://live.artidijitalmedya.com/artidijital_sutv/sutv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sx1c5JhM/In-Shot-20260309-113739867.png" group-title="Musiqi",EZGİ TV
+https://live.euromediacenter.com/ezgitv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Türk",Kocaeli TV HD
+https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
+#EXTINF:-1 group-title="Sinema",Playerfilm Türkiye
+https://catcast.ismailturret.workers.dev/https://catcast.tv/playerfilm%20turkiye.m3u8
+#EXTINF:-1 group-title="Musiqi",Dreamtürk
+http://ha1.159843.xyz/live/serkan123SAHIOGLU/srk2024shgl/342279.ts
+#EXTINF:-1 group-title="Türk",Meltem Tv
+https://vhxyrsly.rocketcdn.com/meltemtv/chunklist.m3u8
+#EXTINF:-1 group-title="Türk",TRT NOSTALJİ
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
+#EXTINF:-1 group-title="Türk",Yeşil Deniz 7/24
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/yesil-deniz.m3u8
+#EXTINF:-1 group-title="Türk",Göpsen Tv
+https://canli.gopsentv.com:3604/stream/play.m3u8
+#EXTINF:-1 group-title="Sinema",HABABAM SINIFI
+https://catcast.ismailturret.workers.dev/hababam.m3u8
+#EXTINF:-1 tvg-name="AZ: NEW TV HD" group-title="Sinema",Yeşilcam Filmleri
+http://sourcexc.com:8080/live/focusstream/25514299/783134.ts
+#EXTINF:-1 group-title="Sinema",TR : Proturk LOCA 2 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189128
+#EXTINF:-1 group-title="Sinema",TR : Proturk Bilim Kurgu HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189129
+#EXTINF:-1 group-title="Sinema",TR : Proturk Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189130
+#EXTINF:-1 group-title="Sinema",TR : Proturk Gerilim HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189131
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/59Cd5mGN/viasat-epic-drama.png" group-title="Sinema",VİASAT EPİC DRAMA
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:C0:8F:65&stream=1471701&extension=ts&play_token=POSWGUQYoB
+#EXTINF:-1  group-title="Sinema",RİZE TÜRK
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Max Yeşilçam
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxyesilcam.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Max Deadpool
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxdeadpool.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Max Korku
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxkorku.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Max Dağ
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikmaxdag.m3u8
+#EXTINF:-1 group-title="Türk",Tv25
+https://raw.githubusercontent.com/fraudiay79/strm/refs/heads/main/platforms/links/ge/tv25.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Prime Eşref Tek
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimeesreftek.m3u8
+#EXTINF:-1 group-title="Türk",Begen Tv
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+#EXTINF:-1 group-title="Türk",Flux tv
+https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
+#EXTINF:-1  group-title="Sinema",Fanatik Prime Bizimkiler
+https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikprimebizimkiler.m3u8
+#EXTINF:-1 group-title="Sinema",TR : Proturk Korku HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189132
+#EXTINF:-1 group-title="Sinema",TR : Proturk DRAM HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189133
+#EXTINF:-1 group-title="Sinema",TR : Proturk Fantastic HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189134
+#EXTINF:-1 group-title="Sinema",TR : Proturk Macera HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189135
+#EXTINF:-1 group-title="Sinema",TR : Proturk Comedy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189136
+#EXTINF:-1 group-title="Sinema",TR : Proturk Vizyon HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189137
+#EXTINF:-1 group-title="Sinema",TR : Proturk Yerli HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189138
+#EXTINF:-1 group-title="Sinema",TR : Proturk Uzakdoğu HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189139
+#EXTINF:-1 group-title="Sinema",TR : Proturk Western HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189140
+#EXTINF:-1 group-title="Sinema",TR : Proturk Orjinal HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189142
+#EXTINF:-1 group-title="Sinema",TR : Proturk Yeşilçam HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189144
+#EXTINF:-1 group-title="Sinema",TR : Arena BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189146
+#EXTINF:-1 group-title="Sinema",TR : FIX Cinema Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189147
+#EXTINF:-1 group-title="Sinema",TR : KING BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189148
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189149
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Fantastic HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189150
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Bilim Kurgu HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189151
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Macera HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189152
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Korku HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189153
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Comedy HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189154
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX DRAM HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189155
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Western HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189156
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Vizyon HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189157
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Yerli HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189158
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX GOLD HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189159
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Marvel HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189160
+#EXTINF:-1 group-title="Sinema",TR : MEGA BOX Yeşilçam HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189161
+#EXTINF:-1 group-title="Sinema",TR : REAL BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189162
+#EXTINF:-1 group-title="Sinema",TR : Dream BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189163
+#EXTINF:-1 group-title="Sinema",TR : FILM BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189164
+#EXTINF:-1 group-title="Sinema",TR : Smart BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189165
+#EXTINF:-1 group-title="Sinema",TR : Global BOX Action HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189166
+#EXTINF:-1 group-title="Sinema",TR : Sinevizyon TURK 7 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/9214
+#EXTINF:-1 group-title="Sinema",TR : MAX Premier HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/9255
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W3LFzchs/images-removebg-preview-(3).png" group-title="Sinema",DENİZ POSTASI
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png" group-title="Sinema",CİNE5 TV
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d0YrbxXS/12029-removebg-preview.png" group-title="Sinema",TELEZEN
+https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/telezentvchannel.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4ySpcvvF/37593099-ico.png" group-title="Sinema",CENNET MAHALLESİ TV
+https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title="Sinema",TIVIONE SERIES 4
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197150&extension=ts&play_token=Qyg7xZtKPS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title="Sinema",TIVIONE BOX OFFICE 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197154&extension=ts&play_token=DhHmxaaEy1
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/ARABIA/TiviOneENTERTAINMENT/TiviOne-movies-183472.png" group-title="Sinema",TIVIONE MOVIES TURK
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197155&extension=ts&play_token=bGp1orGGzP
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title="Sinema",TIVIONE BOX OFFICE 3
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197152&extension=ts&play_token=fkElbmWwon
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/DiziSmartPremium.tr.png" group-title="Sinema",DIZISMART PREMIUM
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197141&extension=ts&play_token=DviKGVpwou
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197130&extension=ts&play_token=OGpmnWnGk8
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_MOVIES_Premiere.png" group-title="Sinema",TIVIONE MOVIES PREMIERE 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197142&extension=ts&play_token=a2Cuv0JYUx
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title="Sinema",TIVIONE SERIES 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197148&extension=ts&play_token=AZ1nfBwDC5
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/MIX/TRTiviOneBOXOFFICE.png" group-title="Sinema",TIVIONE BOX OFFICE 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197153&extension=ts&play_token=X6RnnsIbuZ
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dizzismart_classic.png" group-title="Sinema",MOVIESMART CLASSIC
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197139&extension=ts&play_token=ZOc5rxcKi6
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dizzismart_classic.png" group-title="Sinema",MOVIESMART TURK
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197136&extension=ts&play_token=XUCMlJbssm
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_SERIES.png" group-title="Sinema",TIVIONE SERIES 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197146&extension=ts&play_token=1rohPQEEBT
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TiviOne_MOVIES_Premiere.png" group-title="Sinema",TIVIONE MOVIES PREMIERE 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197143&extension=ts&play_token=TIWsWdf93Z
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV 1001
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197121&extension=ts&play_token=jNoNfQTSEm
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV AKSIYON 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197133&extension=ts&play_token=vz7x3ifk8a
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV AILE 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197131&extension=ts&play_token=X9NOzCl3Xm
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197129&extension=ts&play_token=zLg0pNC7FA
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV 1002
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197120&extension=ts&play_token=4qs9Rb6Vm6
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV AKSIYON 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197134&extension=ts&play_token=nFUwnunQ3l
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV KOMEDI 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197125&extension=ts&play_token=WptkWfQkrP
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV KOMEDI 1
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197126&extension=ts&play_token=VsyScjJNVY
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/SINEMATV-GRI.png" group-title="Sinema",SINEMA TV AILE 2
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197132&extension=ts&play_token=Bbe8LhucdQ
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dizzismart.png" group-title="Sinema",DIZISMART MAX
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197140&extension=ts&play_token=IsxEkfERFU
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/640px-Epic-Drama.png" group-title="Sinema",EPIC DRAMA
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197138&extension=ts&play_token=3Go4nzhX4j
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",AKSIYON 1
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275555&extension=ts&play_token=BbF3r8bw7o
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",AKSIYON 3
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275553&extension=ts&play_token=QU7r6URZrk
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",AKSIYON 2
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275554&extension=ts&play_token=OnNqa4ssRA
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",SINEMA TURK 3
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275542&extension=ts&play_token=ONhvMMDFFm
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="Sinema",VIZYON 2
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275539&extension=ts&play_token=Ggsjm8WaZW
+#EXTINF:-1 group-title="Sinema",TR : Proturk LOCA 1 HD
+http://bigbosstv.live:8080/live:iptvtree/DNKIsU0W6VIFxhzW/189127
+#EXTINF:-1 tvg-name="Первый канал FHD" group-title="Rus",Первый канал FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813352
+#EXTINF:-1 tvg-name="Первый канал HD" group-title="Rus",Первый канал HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813351
+#EXTINF:-1 tvg-name="Первый канал" group-title="Rus",Первый канал
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813350
+#EXTINF:-1 tvg-name="Первый канал +1" group-title="Rus",Первый канал +1
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813349
+#EXTINF:-1 tvg-name="Первый канал +2" group-title="Rus",Первый канал +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813348
+#EXTINF:-1 tvg-name="Первый канал +3" group-title="Rus",Первый канал +3
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813347
+#EXTINF:-1 tvg-name="Первый канал HD +4" group-title="Rus",Первый канал HD +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813346
+#EXTINF:-1 tvg-name="Первый канал +5" group-title="Rus",Первый канал +5
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813345
+#EXTINF:-1 tvg-name="Первый канал +7" group-title="Rus",Первый канал +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813344
+#EXTINF:-1 tvg-name="Первый канал +8" group-title="Rus",Первый канал +8
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813343
+#EXTINF:-1 tvg-name="Первый канал СНГ" group-title="Rus",Первый канал СНГ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813342
+#EXTINF:-1 tvg-name="Россия 1 FHD" group-title="Rus",Россия 1 FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813341
+#EXTINF:-1 tvg-name="Россия 1 HD" group-title="Rus",Россия 1 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813340
+#EXTINF:-1 tvg-name="Россия 1" group-title="Rus",Россия 1
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813339
+#EXTINF:-1 tvg-name="Россия 1 HD +1" group-title="Rus",Россия 1 HD +1
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813338
+#EXTINF:-1 tvg-name="Россия 1 +1" group-title="Rus",Россия 1 +1
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813337
+#EXTINF:-1 tvg-name="Россия 1 HD +2" group-title="Rus",Россия 1 HD +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813336
+#EXTINF:-1 tvg-name="Россия 1 +2" group-title="Rus",Россия 1 +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813335
+#EXTINF:-1 tvg-name="Россия 1 HD +3" group-title="Rus",Россия 1 HD +3
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813334
+#EXTINF:-1 tvg-name="Россия 1 +3" group-title="Rus",Россия 1 +3
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813333
+#EXTINF:-1 tvg-name="Россия 1 HD +4" group-title="Rus",Россия 1 HD +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813332
+#EXTINF:-1 tvg-name="Россия 1 +4" group-title="Rus",Россия 1 +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813331
+#EXTINF:-1 tvg-name="Россия 1 HD +5" group-title="Rus",Россия 1 HD +5
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813330
+#EXTINF:-1 tvg-name="Россия 1 +5" group-title="Rus",Россия 1 +5
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813329
+#EXTINF:-1 tvg-name="Россия 1 HD +6" group-title="Rus",Россия 1 HD +6
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813328
+#EXTINF:-1 tvg-name="Россия 1 +6" group-title="Rus",Россия 1 +6
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813327
+#EXTINF:-1 tvg-name="Россия 1 HD +7" group-title="Rus",Россия 1 HD +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813326
+#EXTINF:-1 tvg-name="Россия 1 +7" group-title="Rus",Россия 1 +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813325
+#EXTINF:-1 tvg-name="Россия 1 HD +8" group-title="Rus",Россия 1 HD +8
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813324
+#EXTINF:-1 tvg-name="Россия 1 +8" group-title="Rus",Россия 1 +8
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813323
+#EXTINF:-1 tvg-name="Россия 1 +9" group-title="Rus",Россия 1 +9
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813322
+#EXTINF:-1 tvg-name="НТВ FHD" group-title="Rus",НТВ FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813321
+#EXTINF:-1 tvg-name="НТВ HD" group-title="Rus",НТВ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813320
+#EXTINF:-1 tvg-name="НТВ" group-title="Rus",НТВ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813319
+#EXTINF:-1 tvg-name="НТВ HD +2" group-title="Rus",НТВ HD +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813318
+#EXTINF:-1 tvg-name="НТВ +2" group-title="Rus",НТВ +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813317
+#EXTINF:-1 tvg-name="НТВ HD +4" group-title="Rus",НТВ HD +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813316
+#EXTINF:-1 tvg-name="НТВ +4" group-title="Rus",НТВ +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813315
+#EXTINF:-1 tvg-name="НТВ +7" group-title="Rus",НТВ +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813314
+#EXTINF:-1 tvg-name="НТВ-Мир" group-title="Rus",НТВ-Мир
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813313
+#EXTINF:-1 tvg-name="ТНТ FHD" group-title="Rus",ТНТ FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813312
+#EXTINF:-1 tvg-name="ТНТ HD" group-title="Rus",ТНТ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813311
+#EXTINF:-1 tvg-name="ТНТ" group-title="Rus",ТНТ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813310
+#EXTINF:-1 tvg-name="ТНТ HD +2" group-title="Rus",ТНТ HD +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813309
+#EXTINF:-1 tvg-name="ТНТ +2" group-title="Rus",ТНТ +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813308
+#EXTINF:-1 tvg-name="ТНТ HD +4" group-title="Rus",ТНТ HD +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813307
+#EXTINF:-1 tvg-name="ТНТ +4" group-title="Rus",ТНТ +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813306
+#EXTINF:-1 tvg-name="ТНТ HD +7" group-title="Rus",ТНТ HD +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813305
+#EXTINF:-1 tvg-name="ТНТ +7" group-title="Rus",ТНТ +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813304
+#EXTINF:-1 tvg-name="ТНТ International" group-title="Rus",ТНТ International
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813303
+#EXTINF:-1 tvg-name="ТНТ4 HD" group-title="Rus",ТНТ4 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813302
+#EXTINF:-1 tvg-name="ТНТ4" group-title="Rus",ТНТ4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813301
+#EXTINF:-1 tvg-name="ТНТ4 +2" group-title="Rus",ТНТ4 +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813300
+#EXTINF:-1 tvg-name="ТНТ4 +4" group-title="Rus",ТНТ4 +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813299
+#EXTINF:-1 tvg-name="ТНТ4 +7" group-title="Rus",ТНТ4 +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813298
+#EXTINF:-1 tvg-name="СТС FHD" group-title="Rus",СТС FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813297
+#EXTINF:-1 tvg-name="СТС HD" group-title="Rus",СТС HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813296
+#EXTINF:-1 tvg-name="СТС" group-title="Rus",СТС
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813295
+#EXTINF:-1 tvg-name="СТС +2" group-title="Rus",СТС +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813294
+#EXTINF:-1 tvg-name="СТС +4" group-title="Rus",СТС +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813293
+#EXTINF:-1 tvg-name="СТС +7" group-title="Rus",СТС +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813292
+#EXTINF:-1 tvg-name="СТС International" group-title="Rus",СТС International
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813291
+#EXTINF:-1 tvg-name="СТС Love" group-title="Rus",СТС Love
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813290
+#EXTINF:-1 tvg-name="РЕН ТВ FHD" group-title="Rus",РЕН ТВ FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813289
+#EXTINF:-1 tvg-name="Рен ТВ HD" group-title="Rus",Рен ТВ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813288
+#EXTINF:-1 tvg-name="Рен ТВ" group-title="Rus",Рен ТВ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813287
+#EXTINF:-1 tvg-name="Рен ТВ +2" group-title="Rus",Рен ТВ +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813286
+#EXTINF:-1 tvg-name="Рен ТВ +4" group-title="Rus",Рен ТВ +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813285
+#EXTINF:-1 tvg-name="Рен ТВ +7" group-title="Rus",Рен ТВ +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813284
+#EXTINF:-1 tvg-name="ТВЦ FHD" group-title="Rus",ТВЦ FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813283
+#EXTINF:-1 tvg-name="ТВЦ HD" group-title="Rus",ТВЦ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813282
+#EXTINF:-1 tvg-name="ТВЦ" group-title="Rus",ТВЦ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813281
+#EXTINF:-1 tvg-name="ТВЦ +2" group-title="Rus",ТВЦ +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813280
+#EXTINF:-1 tvg-name="ТВЦ +4" group-title="Rus",ТВЦ +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813279
+#EXTINF:-1 tvg-name="ТВЦ +7" group-title="Rus",ТВЦ +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813278
+#EXTINF:-1 tvg-name="Звезда HD" group-title="Rus",Звезда HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813277
+#EXTINF:-1 tvg-name="Звезда" group-title="Rus",Звезда
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813276
+#EXTINF:-1 tvg-name="Звезда +2" group-title="Rus",Звезда +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813275
+#EXTINF:-1 tvg-name="Звезда +4" group-title="Rus",Звезда +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813274
+#EXTINF:-1 tvg-name="Звезда +7" group-title="Rus",Звезда +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813273
+#EXTINF:-1 tvg-name="Звезда Плюс HD" group-title="Rus",Звезда Плюс HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813272
+#EXTINF:-1 tvg-name="Пятый канал HD" group-title="Rus",Пятый канал HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813271
+#EXTINF:-1 tvg-name="Пятый канал +2" group-title="Rus",Пятый канал +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813270
+#EXTINF:-1 tvg-name="Пятый канал +7" group-title="Rus",Пятый канал +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813269
+#EXTINF:-1 tvg-name="ТВ3 FHD" group-title="Rus",ТВ3 FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813268
+#EXTINF:-1 tvg-name="ТВ3 HD" group-title="Rus",ТВ3 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813267
+#EXTINF:-1 tvg-name="ТВ3" group-title="Rus",ТВ3
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813266
+#EXTINF:-1 tvg-name="ТВ3 +2" group-title="Rus",ТВ3 +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813265
+#EXTINF:-1 tvg-name="ТВ3 +4" group-title="Rus",ТВ3 +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813264
+#EXTINF:-1 tvg-name="ТВ3 +7" group-title="Rus",ТВ3 +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813263
+#EXTINF:-1 tvg-name="Мир FHD" group-title="Rus",Мир FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813262
+#EXTINF:-1 tvg-name="Мир HD" group-title="Rus",Мир HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813261
+#EXTINF:-1 tvg-name="Мир" group-title="Rus",Мир
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813260
+#EXTINF:-1 tvg-name="Мир +2" group-title="Rus",Мир +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813259
+#EXTINF:-1 tvg-name="Мир +4" group-title="Rus",Мир +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813258
+#EXTINF:-1 tvg-name="Мир +7" group-title="Rus",Мир +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813257
+#EXTINF:-1 tvg-name="Пятница! FHD" group-title="Rus",Пятница! FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813256
+#EXTINF:-1 tvg-name="Пятница! HD" group-title="Rus",Пятница! HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813255
+#EXTINF:-1 tvg-name="Пятница!" group-title="Rus",Пятница!
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813254
+#EXTINF:-1 tvg-name="Пятница! +4" group-title="Rus",Пятница! +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813253
+#EXTINF:-1 tvg-name="Пятница! +6" group-title="Rus",Пятница! +6
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813252
+#EXTINF:-1 tvg-name="Пятница! +7" group-title="Rus",Пятница! +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813251
+#EXTINF:-1 tvg-name="Суббота! FHD" group-title="Rus",Суббота! FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813250
+#EXTINF:-1 tvg-name="Суббота! HD" group-title="Rus",Суббота! HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813249
+#EXTINF:-1 tvg-name="Суббота!" group-title="Rus",Суббота!
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813248
+#EXTINF:-1 tvg-name="Суббота! +2" group-title="Rus",Суббота! +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813247
+#EXTINF:-1 tvg-name="Суббота! +4" group-title="Rus",Суббота! +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813246
+#EXTINF:-1 tvg-name="Суббота! +7" group-title="Rus",Суббота! +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813245
+#EXTINF:-1 tvg-name="Домашний FHD" group-title="Rus",Домашний FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813244
+#EXTINF:-1 tvg-name="Домашний HD" group-title="Rus",Домашний HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813243
+#EXTINF:-1 tvg-name="Домашний" group-title="Rus",Домашний
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813242
+#EXTINF:-1 tvg-name="Домашний +2" group-title="Rus",Домашний +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813241
+#EXTINF:-1 tvg-name="Домашний +4" group-title="Rus",Домашний +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813240
+#EXTINF:-1 tvg-name="Домашний +7" group-title="Rus",Домашний +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813239
+#EXTINF:-1 tvg-name="Перец INT" group-title="Rus",Перец INT
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813238
+#EXTINF:-1 tvg-name="Че!" group-title="Rus",Че!
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813237
+#EXTINF:-1 tvg-name="Че!" group-title="Rus",Че!
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813236
+#EXTINF:-1 tvg-name="Че! +2" group-title="Rus",Че! +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813235
+#EXTINF:-1 tvg-name="Че! +4" group-title="Rus",Че! +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813234
+#EXTINF:-1 tvg-name="Че! +7" group-title="Rus",Че! +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813233
+#EXTINF:-1 tvg-name="ОТР" group-title="Rus",ОТР
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813232
+#EXTINF:-1 tvg-name="Ю (МСК)" group-title="Rus",Ю (МСК)
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813231
+#EXTINF:-1 tvg-name="Ю" group-title="Rus",Ю
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813230
+#EXTINF:-1 tvg-name="Ю +2" group-title="Rus",Ю +2
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813229
+#EXTINF:-1 tvg-name="Ю +4" group-title="Rus",Ю +4
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813228
+#EXTINF:-1 tvg-name="Ю +7" group-title="Rus",Ю +7
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813227
+#EXTINF:-1 tvg-name="Россия К" group-title="Rus",Россия К
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813226
+#EXTINF:-1 tvg-name="Санкт-Петербург HD" group-title="Rus",Санкт-Петербург HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813225
+#EXTINF:-1 tvg-name="Спас" group-title="Rus",Спас
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813224
+#EXTINF:-1 tvg-name="Союз" group-title="Rus",Союз
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813223
+#EXTINF:-1 tvg-name="Русский север" group-title="Rus",Русский север
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813222
+#EXTINF:-1 tvg-name="78 канал" group-title="Rus",78 канал
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813221
+#EXTINF:-1 tvg-name="Доверие" group-title="Rus",Доверие
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813220
+#EXTINF:-1 tvg-name="Глас" group-title="Rus",Глас
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813219
+#EXTINF:-1 tvg-name="ТНВ-Планета" group-title="Rus",ТНВ-Планета
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813218
+#EXTINF:-1 tvg-name="Россия 24" group-title="Rus",Россия 24
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813217
+#EXTINF:-1 tvg-name="Соловьёв LIVE" group-title="Rus",Соловьёв LIVE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813216
+#EXTINF:-1 tvg-name="РБК HD" group-title="Rus",РБК HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813215
+#EXTINF:-1 tvg-name="РБК" group-title="Rus",РБК
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813214
+#EXTINF:-1 tvg-name="360 Новости HD" group-title="Rus",360 Новости HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813213
+#EXTINF:-1 tvg-name="Мир 24" group-title="Rus",Мир 24
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813212
+#EXTINF:-1 tvg-name="Москва 24" group-title="Rus",Москва 24
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813211
+#EXTINF:-1 tvg-name="ЛенТВ 24" group-title="Rus",ЛенТВ 24
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813210
+#EXTINF:-1 tvg-name="Луганск 24" group-title="Rus",Луганск 24
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813209
+#EXTINF:-1 tvg-name="News Front" group-title="Rus",News Front
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813208
+#EXTINF:-1 tvg-name="ЦарьГрад" group-title="Rus",ЦарьГрад
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813207
+#EXTINF:-1 tvg-name="Russia Today HD" group-title="Rus",Russia Today HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813206
+#EXTINF:-1 tvg-name="Евроновости" group-title="Rus",Евроновости
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813205
+#EXTINF:-1 tvg-name="RTVI" group-title="Rus",RTVI
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813204
+#EXTINF:-1 tvg-name="Красная линия" group-title="Rus",Красная линия
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813203
+#EXTINF:-1 tvg-name="ЭхоТВ" group-title="Rus",ЭхоТВ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813202
+#EXTINF:-1 tvg-name="TravelXP HD" group-title="Rus",TravelXP HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813194
+#EXTINF:-1 tvg-name="Русская история HD" group-title="Rus",Русская история HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813193
+#EXTINF:-1 tvg-name="Живая Природа HD" group-title="Rus",Живая Природа HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813192
+#EXTINF:-1 tvg-name="Моя Стихия FHD" group-title="Rus",Моя Стихия FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813191
+#EXTINF:-1 tvg-name="В мире животных HD" group-title="Rus",В мире животных HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813190
+#EXTINF:-1 tvg-name="Travel Channel HD" group-title="Rus",Travel Channel HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813189
+#EXTINF:-1 tvg-name="Travel+Adventure HD" group-title="Rus",Travel+Adventure HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813188
+#EXTINF:-1 tvg-name="Discovery HD" group-title="Rus",Discovery HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813187
+#EXTINF:-1 tvg-name="Investigation Discovery HD" group-title="Rus",Investigation Discovery HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813186
+#EXTINF:-1 tvg-name="National Geographic HD" group-title="Rus",National Geographic HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813185
+#EXTINF:-1 tvg-name="Nat Geo Wild HD" group-title="Rus",Nat Geo Wild HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813184
+#EXTINF:-1 tvg-name="Animal Planet HD" group-title="Rus",Animal Planet HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813183
+#EXTINF:-1 tvg-name="Animal Planet" group-title="Rus",Animal Planet
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813182
+#EXTINF:-1 tvg-name="Приключения HD" group-title="Rus",Приключения HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813181
+#EXTINF:-1 tvg-name="Моя Планета HD" group-title="Rus",Моя Планета HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813180
+#EXTINF:-1 tvg-name="The Explorers HD" group-title="Rus",The Explorers HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813179
+#EXTINF:-1 tvg-name="Конгресс ТВ HD" group-title="Rus",Конгресс ТВ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813178
+#EXTINF:-1 tvg-name="Чемодан ТВ HD" group-title="Rus",Чемодан ТВ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813177
+#EXTINF:-1 tvg-name="Мы HD" group-title="Rus",Мы HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813176
+#EXTINF:-1 tvg-name="Кто есть кто" group-title="Rus",Кто есть кто
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813175
+#EXTINF:-1 tvg-name="Тайны Галактики HD" group-title="Rus",Тайны Галактики HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813174
+#EXTINF:-1 tvg-name="Первый Космический HD" group-title="Rus",Первый Космический HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813173
+#EXTINF:-1 tvg-name="Curiosity Stream HD" group-title="Rus",Curiosity Stream HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813172
+#EXTINF:-1 tvg-name="Nano HD" group-title="Rus",Nano HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813171
+#EXTINF:-1 tvg-name="Наука 2.0 HD" group-title="Rus",Наука 2.0 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813170
+#EXTINF:-1 tvg-name="Диалоги о рыбалке" group-title="Rus",Диалоги о рыбалке
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813169
+#EXTINF:-1 tvg-name="Дикая Рыбалка HD" group-title="Rus",Дикая Рыбалка HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813168
+#EXTINF:-1 tvg-name="Рыболов" group-title="Rus",Рыболов
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813167
+#EXTINF:-1 tvg-name="Охота и рыбалка" group-title="Rus",Охота и рыбалка
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813166
+#EXTINF:-1 tvg-name="Охотник и рыболов HD" group-title="Rus",Охотник и рыболов HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813165
+#EXTINF:-1 tvg-name="Дикая Охота HD" group-title="Rus",Дикая Охота HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813164
+#EXTINF:-1 tvg-name="Дикий" group-title="Rus",Дикий
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813163
+#EXTINF:-1 tvg-name="Наша Тема HD" group-title="Rus",Наша Тема HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813162
+#EXTINF:-1 tvg-name="Мир Вокруг HD" group-title="Rus",Мир Вокруг HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813161
+#EXTINF:-1 tvg-name="Океан! HD" group-title="Rus",Океан! HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813160
+#EXTINF:-1 tvg-name="365 дней" group-title="Rus",365 дней
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813159
+#EXTINF:-1 tvg-name="Оружие" group-title="Rus",Оружие
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813158
+#EXTINF:-1 tvg-name="#КтоКуда" group-title="Rus",#КтоКуда
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813157
+#EXTINF:-1 tvg-name="РЖД ТВ" group-title="Rus",РЖД ТВ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813156
+#EXTINF:-1 tvg-name="History HD" group-title="Rus",History HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813155
+#EXTINF:-1 tvg-name="H2 HD" group-title="Rus",H2 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813154
+#EXTINF:-1 tvg-name="RTД HD" group-title="Rus",RTД HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813153
+#EXTINF:-1 tvg-name="Точка. РФ HD" group-title="Rus",Точка. РФ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813152
+#EXTINF:-1 tvg-name="CGTN Русский" group-title="Rus",CGTN Русский
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813151
+#EXTINF:-1 tvg-name="HGTV HD" group-title="Rus",HGTV HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813150
+#EXTINF:-1 tvg-name="История" group-title="Rus",История
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813149
+#EXTINF:-1 tvg-name="Большая Азия HD" group-title="Rus",Большая Азия HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813148
+#EXTINF:-1 tvg-name="ZooПарк" group-title="Rus",ZooПарк
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813147
+#EXTINF:-1 tvg-name="24 Техно" group-title="Rus",24 Техно
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813146
+#EXTINF:-1 tvg-name="Усадьба" group-title="Rus",Усадьба
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813145
+#EXTINF:-1 tvg-name="Бобёр" group-title="Rus",Бобёр
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813144
+#EXTINF:-1 tvg-name="Тайна" group-title="Rus",Тайна
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813143
+#EXTINF:-1 tvg-name="Insight HD (Eng)" group-title="Rus",Insight HD (Eng)
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813142
+#EXTINF:-1 tvg-name="Живая планета HD" group-title="Rus",Живая планета HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813141
+#EXTINF:-1 tvg-name="RTG HD" group-title="Rus",RTG HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813140
+#EXTINF:-1 tvg-name="RTG" group-title="Rus",RTG
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813139
+#EXTINF:-1 tvg-name="Epic HD" group-title="Rus",Epic HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813138
+#EXTINF:-1 tvg-name="viju Viasat Nature HD" group-title="Rus",viju Viasat Nature HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813137
+#EXTINF:-1 tvg-name="viju Viasat Nature" group-title="Rus",viju Viasat Nature
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813136
+#EXTINF:-1 tvg-name="viju Explore HD" group-title="Rus",viju Explore HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813135
+#EXTINF:-1 tvg-name="viju Viasat Explore" group-title="Rus",viju Viasat Explore
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813134
+#EXTINF:-1 tvg-name="viju Viasat History HD" group-title="Rus",viju Viasat History HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813133
+#EXTINF:-1 tvg-name="viju Viasat History" group-title="Rus",viju Viasat History
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813132
+#EXTINF:-1 tvg-name="viju+ Planet HD" group-title="Rus",viju+ Planet HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813131
+#EXTINF:-1 tvg-name="Viasat Explore HD CEE" group-title="Rus",Viasat Explore HD CEE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813130
+#EXTINF:-1 tvg-name="Viasat History HD CEE" group-title="Rus",Viasat History HD CEE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813129
+#EXTINF:-1 tvg-name="Viasat Nature CEE" group-title="Rus",Viasat Nature CEE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813128
+#EXTINF:-1 tvg-name="Da Vinci" group-title="Rus",Da Vinci
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813127
+#EXTINF:-1 tvg-name="Живи! HD" group-title="Rus",Живи! HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813126
+#EXTINF:-1 tvg-name="TVMChannel" group-title="Rus",TVMChannel
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813125
+#EXTINF:-1 tvg-name="Авто Плюс" group-title="Rus",Авто Плюс
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813124
+#EXTINF:-1 tvg-name="Загородная жизнь" group-title="Rus",Загородная жизнь
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813123
+#EXTINF:-1 tvg-name="Здоровое ТВ" group-title="Rus",Здоровое ТВ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813122
+#EXTINF:-1 tvg-name="Зоо ТВ" group-title="Rus",Зоо ТВ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813121
+#EXTINF:-1 tvg-name="Мужской" group-title="Rus",Мужской
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813120
+#EXTINF:-1 tvg-name="Поехали!" group-title="Rus",Поехали!
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813119
+#EXTINF:-1 tvg-name="ЕГЭ ТВ" group-title="Rus",ЕГЭ ТВ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813118
+#EXTINF:-1 tvg-name="Открытый мир" group-title="Rus",Открытый мир
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813117
+#EXTINF:-1 tvg-name="Живи Активно HD" group-title="Rus",Живи Активно HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813116
+#EXTINF:-1 tvg-name="Глазами туриста HD" group-title="Rus",Глазами туриста HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813115
+#EXTINF:-1 tvg-name="Big Planet HD" group-title="Rus",Big Planet HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813114
+#EXTINF:-1 tvg-name="TERRA HD" group-title="Rus",TERRA HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813113
+#EXTINF:-1 tvg-name="Неизвестная Россия HD" group-title="Rus",Неизвестная Россия HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813112
+#EXTINF:-1 tvg-name="Телекафе" group-title="Rus",Телекафе
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813111
+#EXTINF:-1 tvg-name="Научпоп HD" group-title="Rus",Научпоп HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813110
+#EXTINF:-1 tvg-name="Совершенно секретно (Top Secret)" group-title="Rus",Совершенно секретно (Top Secret)
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813109
+#EXTINF:-1 tvg-name="Доктор" group-title="Rus",Доктор
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813108
+#EXTINF:-1 tvg-name="English Club HD" group-title="Rus",English Club HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/813107
+#EXTINF:-1 tvg-name="Travel HD" group-title="Rus",Travel HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/481242
+#EXTINF:-1 tvg-name="Docubox HD" group-title="Rus",Docubox HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/481233
+#EXTINF:-1 tvg-name="Zagorodniy HD" group-title="Rus",Zagorodniy HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/481215
+#EXTINF:-1 tvg-name="Кино UHD" group-title="Rus",Кино UHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812989
+#EXTINF:-1 tvg-name="Мосфильм: золотая коллекция HD" group-title="Rus",Мосфильм: золотая коллекция HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812988
+#EXTINF:-1 tvg-name="Мосфильм: золотая коллекция" group-title="Rus",Мосфильм: золотая коллекция
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812987
+#EXTINF:-1 tvg-name="Мосфильм: золотая коллекция +4 HD" group-title="Rus",Мосфильм: золотая коллекция +4 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812986
+#EXTINF:-1 tvg-name="Госфильмофонд. Машина времени" group-title="Rus",Госфильмофонд. Машина времени
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812985
+#EXTINF:-1 tvg-name="4К Русское кино" group-title="Rus",4К Русское кино
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812984
+#EXTINF:-1 tvg-name="Хит HD" group-title="Rus",Хит HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812983
+#EXTINF:-1 tvg-name="НТВ Сериал" group-title="Rus",НТВ Сериал
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812982
+#EXTINF:-1 tvg-name="НТВ Хит" group-title="Rus",НТВ Хит
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812981
+#EXTINF:-1 tvg-name="Патриот" group-title="Rus",Патриот
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812980
+#EXTINF:-1 tvg-name="Окко ТВ HD" group-title="Rus",Окко ТВ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812979
+#EXTINF:-1 tvg-name="START Air" group-title="Rus",START Air
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812978
+#EXTINF:-1 tvg-name="START World" group-title="Rus",START World
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812977
+#EXTINF:-1 tvg-name="Дом кино" group-title="Rus",Дом кино
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812976
+#EXTINF:-1 tvg-name="Дом кино Премиум HD" group-title="Rus",Дом кино Премиум HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812975
+#EXTINF:-1 tvg-name="Кино ТВ HD" group-title="Rus",Кино ТВ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812974
+#EXTINF:-1 tvg-name="SAGA TV HD" group-title="Rus",SAGA TV HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812973
+#EXTINF:-1 tvg-name="ЕвроКино HD" group-title="Rus",ЕвроКино HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812972
+#EXTINF:-1 tvg-name="Киноджем 1 HD" group-title="Rus",Киноджем 1 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812971
+#EXTINF:-1 tvg-name="Киноджем 2 HD" group-title="Rus",Киноджем 2 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812970
+#EXTINF:-1 tvg-name="viju TV1000 HD" group-title="Rus",viju TV1000 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812969
+#EXTINF:-1 tvg-name="viju TV1000" group-title="Rus",viju TV1000
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812968
+#EXTINF:-1 tvg-name="viju TV1000 Action HD" group-title="Rus",viju TV1000 Action HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812967
+#EXTINF:-1 tvg-name="viju TV1000 Action" group-title="Rus",viju TV1000 Action
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812966
+#EXTINF:-1 tvg-name="viju TV1000 Русское кино HD" group-title="Rus",viju TV1000 Русское кино HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812965
+#EXTINF:-1 tvg-name="viju TV1000 Русское кино" group-title="Rus",viju TV1000 Русское кино
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812964
+#EXTINF:-1 tvg-name="viju TV1000 Новелла HD" group-title="Rus",viju TV1000 Новелла HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812963
+#EXTINF:-1 tvg-name="viju TV1000 Romantica HD" group-title="Rus",viju TV1000 Romantica HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812962
+#EXTINF:-1 tvg-name="viju+ ViP Premiere HD" group-title="Rus",viju+ ViP Premiere HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812961
+#EXTINF:-1 tvg-name="viju+ ViP Comedy HD" group-title="Rus",viju+ ViP Comedy HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812960
+#EXTINF:-1 tvg-name="viju+ ViP Megahit HD" group-title="Rus",viju+ ViP Megahit HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812959
+#EXTINF:-1 tvg-name="viju+ ViP Serial HD" group-title="Rus",viju+ ViP Serial HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812958
+#EXTINF:-1 tvg-name="День Победы HD" group-title="Rus",День Победы HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812957
+#EXTINF:-1 tvg-name="Русский детектив" group-title="Rus",Русский детектив
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812956
+#EXTINF:-1 tvg-name="Русский Бестселлер" group-title="Rus",Русский Бестселлер
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812955
+#EXTINF:-1 tvg-name="Русский Иллюзион HD" group-title="Rus",Русский Иллюзион HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812954
+#EXTINF:-1 tvg-name="Русский Роман HD" group-title="Rus",Русский Роман HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812953
+#EXTINF:-1 tvg-name="Премиальное HD" group-title="Rus",Премиальное HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812952
+#EXTINF:-1 tvg-name="Романтичное HD" group-title="Rus",Романтичное HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812951
+#EXTINF:-1 tvg-name="Комедийное HD" group-title="Rus",Комедийное HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812950
+#EXTINF:-1 tvg-name="Любимое HD" group-title="Rus",Любимое HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812949
+#EXTINF:-1 tvg-name="Остросюжетное HD" group-title="Rus",Остросюжетное HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812948
+#EXTINF:-1 tvg-name="Шокирующее HD" group-title="Rus",Шокирующее HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812947
+#EXTINF:-1 tvg-name="Душевное HD" group-title="Rus",Душевное HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812946
+#EXTINF:-1 tvg-name="Страшное HD" group-title="Rus",Страшное HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812945
+#EXTINF:-1 tvg-name="Кинопремьера HD" group-title="Rus",Кинопремьера HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812944
+#EXTINF:-1 tvg-name="Кинохит FHD" group-title="Rus",Кинохит FHD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812943
+#EXTINF:-1 tvg-name="Киносемья HD" group-title="Rus",Киносемья HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812942
+#EXTINF:-1 tvg-name="Киносемья" group-title="Rus",Киносемья
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812941
+#EXTINF:-1 tvg-name="Кинокомедия HD" group-title="Rus",Кинокомедия HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812940
+#EXTINF:-1 tvg-name="Киномикс HD" group-title="Rus",Киномикс HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812939
+#EXTINF:-1 tvg-name="Киноужас HD" group-title="Rus",Киноужас HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812938
+#EXTINF:-1 tvg-name="Киносвидание HD" group-title="Rus",Киносвидание HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812937
+#EXTINF:-1 tvg-name="Киносерия HD" group-title="Rus",Киносерия HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812936
+#EXTINF:-1 tvg-name="Мужское кино HD" group-title="Rus",Мужское кино HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812935
+#EXTINF:-1 tvg-name="Наше Новое кино HD" group-title="Rus",Наше Новое кино HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812934
+#EXTINF:-1 tvg-name="Родное кино" group-title="Rus",Родное кино
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812933
+#EXTINF:-1 tvg-name="Индийское кино" group-title="Rus",Индийское кино
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812932
+#EXTINF:-1 tvg-name="Киноменю HD" group-title="Rus",Киноменю HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812931
+#EXTINF:-1 tvg-name="Советское кино" group-title="Rus",Советское кино
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812930
+#EXTINF:-1 tvg-name="4ever Cinema HD" group-title="Rus",4ever Cinema HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812929
+#EXTINF:-1 tvg-name="4ever Drama HD" group-title="Rus",4ever Drama HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812928
+#EXTINF:-1 tvg-name="4ever Theater HD" group-title="Rus",4ever Theater HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812927
+#EXTINF:-1 tvg-name="Киноман" group-title="Rus",Киноман
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812926
+#EXTINF:-1 tvg-name="КиноКульт HD" group-title="Rus",КиноКульт HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812925
+#EXTINF:-1 tvg-name="Комедия" group-title="Rus",Комедия
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812924
+#EXTINF:-1 tvg-name=". Sci-Fi" group-title="Rus",. Sci-Fi
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812923
+#EXTINF:-1 tvg-name=". Red HD" group-title="Rus",. Red HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812922
+#EXTINF:-1 tvg-name=". black" group-title="Rus",. black
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812921
+#EXTINF:-1 tvg-name="НСТ" group-title="Rus",НСТ
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812920
+#EXTINF:-1 tvg-name="Trash HD" group-title="Rus",Trash HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812919
+#EXTINF:-1 tvg-name="Hollywood" group-title="Rus",Hollywood
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812918
+#EXTINF:-1 tvg-name="Наш Кинопоказ HD" group-title="Rus",Наш Кинопоказ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812917
+#EXTINF:-1 tvg-name="Наше любимое кино" group-title="Rus",Наше любимое кино
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812916
+#EXTINF:-1 tvg-name="Болт HD" group-title="Rus",Болт HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812915
+#EXTINF:-1 tvg-name="Мир Сериала HD" group-title="Rus",Мир Сериала HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812914
+#EXTINF:-1 tvg-name="Арсенал HD" group-title="Rus",Арсенал HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812913
+#EXTINF:-1 tvg-name="Bollywood HD" group-title="Rus",Bollywood HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812912
+#EXTINF:-1 tvg-name="Amedia Hit HD" group-title="Rus",Amedia Hit HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812911
+#EXTINF:-1 tvg-name="Amedia Premium HD" group-title="Rus",Amedia Premium HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812910
+#EXTINF:-1 tvg-name="A1 HD" group-title="Rus",A1 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812909
+#EXTINF:-1 tvg-name="A2 HD" group-title="Rus",A2 HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812908
+#EXTINF:-1 tvg-name="Timeless Dizi Channel HD" group-title="Rus",Timeless Dizi Channel HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812907
+#EXTINF:-1 tvg-name="Блокбастер HD" group-title="Rus",Блокбастер HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812906
+#EXTINF:-1 tvg-name="Камеди HD" group-title="Rus",Камеди HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812905
+#EXTINF:-1 tvg-name="Наше мужское HD" group-title="Rus",Наше мужское HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812904
+#EXTINF:-1 tvg-name="Про любовь HD" group-title="Rus",Про любовь HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812903
+#EXTINF:-1 tvg-name="Fox HD" group-title="Rus",Fox HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812902
+#EXTINF:-1 tvg-name="Fox Life HD" group-title="Rus",Fox Life HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812901
+#EXTINF:-1 tvg-name="Синема HD" group-title="Rus",Синема HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812900
+#EXTINF:-1 tvg-name="Epic Drama HD" group-title="Rus",Epic Drama HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812899
+#EXTINF:-1 tvg-name="Filmbox" group-title="Rus",Filmbox
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812898
+#EXTINF:-1 tvg-name="Filmbox Arthouse" group-title="Rus",Filmbox Arthouse
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812897
+#EXTINF:-1 tvg-name="Дорама HD" group-title="Rus",Дорама HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812896
+#EXTINF:-1 tvg-name="Shot TV" group-title="Rus",Shot TV
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812895
+#EXTINF:-1 tvg-name="Kino 24" group-title="Rus",Kino 24
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812894
+#EXTINF:-1 tvg-name="Индия" group-title="Rus",Индия
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812893
+#EXTINF:-1 tvg-name="Иллюзион +" group-title="Rus",Иллюзион +
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812892
+#EXTINF:-1 tvg-name="Классика Кино" group-title="Rus",Классика Кино
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812891
+#EXTINF:-1 tvg-name="Наше HD" group-title="Rus",Наше HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812890
+#EXTINF:-1 tvg-name="Наше Наследие HD" group-title="Rus",Наше Наследие HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812889
+#EXTINF:-1 tvg-name="Viasat Kino HD CEE" group-title="Rus",Viasat Kino HD CEE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812888
+#EXTINF:-1 tvg-name="Viasat Kino World CEE" group-title="Rus",Viasat Kino World CEE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812887
+#EXTINF:-1 tvg-name="Viasat Kino Action HD CEE" group-title="Rus",Viasat Kino Action HD CEE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812886
+#EXTINF:-1 tvg-name="Viasat Kino Comedy HD CEE" group-title="Rus",Viasat Kino Comedy HD CEE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812885
+#EXTINF:-1 tvg-name="Viasat Kino Megahit HD CEE" group-title="Rus",Viasat Kino Megahit HD CEE
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812884
+#EXTINF:-1 tvg-name="FamilyJam HD" group-title="Rus",FamilyJam HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812883
+#EXTINF:-1 tvg-name="Синема" group-title="Rus",Синема
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812882
+#EXTINF:-1 tvg-name="Киносезон" group-title="Rus",Киносезон
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812881
+#EXTINF:-1 tvg-name="Победа HD" group-title="Rus",Победа HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812880
+#EXTINF:-1 tvg-name="Cinema Космос ТВ HD" group-title="Rus",Cinema Космос ТВ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812879
+#EXTINF:-1 tvg-name="Flix Snip HD" group-title="Rus",Flix Snip HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812878
+#EXTINF:-1 tvg-name="Plan_B" group-title="Rus",Plan_B
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812877
+#EXTINF:-1 tvg-name="KinoLiving HD" group-title="Rus",KinoLiving HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812876
+#EXTINF:-1 tvg-name="Кинопоказ HD" group-title="Rus",Кинопоказ HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812875
+#EXTINF:-1 tvg-name="Феникс+Кино HD" group-title="Rus",Феникс+Кино HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812874
+#EXTINF:-1 tvg-name="Scream HD" group-title="Rus",Scream HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812873
+#EXTINF:-1 tvg-name="Лавстори HD" group-title="Rus",Лавстори HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812872
+#EXTINF:-1 tvg-name="Romance HD" group-title="Rus",Romance HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812871
+#EXTINF:-1 tvg-name="Suspense HD" group-title="Rus",Suspense HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812870
+#EXTINF:-1 tvg-name="Советская киноклассика HD" group-title="Rus",Советская киноклассика HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812869
+#EXTINF:-1 tvg-name="Кино и Жизнь HD" group-title="Rus",Кино и Жизнь HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812868
+#EXTINF:-1 tvg-name="Время" group-title="Rus",Время
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812867
+#EXTINF:-1 tvg-name="Ретро" group-title="Rus",Ретро
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812866
+#EXTINF:-1 tvg-name="Hollywood HD" group-title="Rus",Hollywood HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812865
+#EXTINF:-1 tvg-name="Star Family HD RU" group-title="Rus",Star Family HD RU
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812864
+#EXTINF:-1 tvg-name="Star Cinema HD RU" group-title="Rus",Star Cinema HD RU
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812863
+#EXTINF:-1 tvg-name="Криминальное HD" group-title="Rus",Криминальное HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812862
+#EXTINF:-1 tvg-name="KION Хит HD" group-title="Rus",KION Хит HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812861
+#EXTINF:-1 tvg-name="Кинеко HD" group-title="Rus",Кинеко HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812860
+#EXTINF:-1 tvg-name="Сапфир HD" group-title="Rus",Сапфир HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812859
+#EXTINF:-1 tvg-name="Detective Jam HD" group-title="Rus",Detective Jam HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812858
+#EXTINF:-1 tvg-name="VHS-ка HD" group-title="Rus",VHS-ка HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812857
+#EXTINF:-1 tvg-name="VHS-ка Сериал HD" group-title="Rus",VHS-ка Сериал HD
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812856
+#EXTINF:-1 tvg-name="Видеокассета VHS" group-title="Rus",Видеокассета VHS
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812855
+#EXTINF:-1 tvg-name="TV | 21" group-title="Rus",TV | 21
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812854
+#EXTINF:-1 tvg-name="СТРК" group-title="Rus",СТРК
+http://frido1.live:8080/HasanE6r7N/Ly4wUqz9/812853
 
