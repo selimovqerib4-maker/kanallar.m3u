@@ -31,7 +31,7 @@ http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/2197/index.m3u8
 https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-bueherde.m3u8
 #EXTINF:-1 group-title="Azərbaycan",AZBRAIN CİNEMA
 http://80.69.59.104:8090/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/uz2h7i73.png" group-title="Azərbaycan",KİNO XİT AZERBAYCAN
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/uz2h7i73.png" group-title="Azərbaycan",KİNO XİT AZƏRBAYCAN
 https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mDg57Tk7/37923086-ico.png" group-title="Azərbaycan",ATV CİNEMA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZEEDV4QP6HVZU3YXP49H3ECB/2120/index.m3u8
@@ -42,7 +42,7 @@ https://tv.mobyservice.ru/livetv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Azərbaycan",BTV Xəbər
 https://btvxeber.com/hls/live/main_stream.m3u8?cookieCheck=1
 #EXTINF:-1 group-title="Azərbaycan",Naxçıvan Tv
-ua101.online24.pm:8222/51709/video.m3u8?token=30D133D6BE6A09A
+http://ua101.online24.pm:8222/51709/video.m3u8?token=30D133D6BE6A09A
 #EXTINF:-1 group-title="Azərbaycan",TV1
 https://gw1.srtstream.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
 #EXTINF:-1 group-title="Film",Sirius City Tv
