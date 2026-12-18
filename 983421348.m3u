@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="Azərbaycan",AZTV1
-http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/32205/index.m3u8
+http://ua101.online24.pm:8222/435/video.m3u8?token=30D133D6BE6A09A
 #EXTINF:-1 group-title="Azərbaycan",AZAD AZERBAYCAN TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Xəzər Tv
@@ -26,7 +26,7 @@ https://sunar.impresents.workers.dev/myztv
 #EXTINF:-1 group-title="Azərbaycan",Dunya TV
 https://stream.dunyatv.az/live/dunyatv.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Medeniyyet Tv
-http://a0f4c6f2.cbilant.com/iptv/DM6BHC5K7BAGZQ/2197/index.m3u8
+http://ua101.online24.pm:8222/438/video.m3u8?token=30D133D6BE6A09A
 #EXTINF:-1 group-title="Azərbaycan",Bu Şəhərdə
 https://catcast.ismailturret.workers.dev/https://catcast.tv/playerkomedi-bueherde.m3u8
 #EXTINF:-1 group-title="Azərbaycan",AZBRAIN CİNEMA
