@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="Azərbaycan",AZTV1
-http://ua101.online24.pm:8222/435/video.m3u8?token=30D133D6BE6A09A
+https://operativmm.az/tvs/az/stream9/stream.m3u8
 #EXTINF:-1 group-title="Azərbaycan",AZAD AZERBAYCAN TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Xəzər Tv
