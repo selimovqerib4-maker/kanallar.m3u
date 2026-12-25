@@ -128,7 +128,7 @@ http://frido1.live:8080/live/HasanE6r7N/Ly4wUqz9/422213.ts
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/FOXTV.png" group-title="Türk",NOW TV
 http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94076.ts
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/KanalD.png" group-title="Türk",KANAL D
-http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94070.ts
+https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?&sid=91645ziah6ci&app=da2109ea-5dfe-4107-89ab-23593336ed61&ce=3
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/startv.png" group-title="Türk",STAR TV HD
 http://solution01.com:80/live/sMD5wGum/hK5B7Yb5nSyf/94072.ts
 #EXTINF:1 tvg-id="birtv.tr" tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/logo_293.png?v=9" group-title="Türk",Bİ KANAL
