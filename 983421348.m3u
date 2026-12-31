@@ -34,7 +34,7 @@ http://80.69.59.104:8090/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/uz2h7i73.png" group-title="Azərbaycan",KİNO XİT AZERBAYCAN
 https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mDg57Tk7/37923086-ico.png" group-title="Azərbaycan",ATV CİNEMA
-http://serv8.iptv11.com:8080/1462/video.m3u8?token=5712CF56F0B18
+http://145.249.115.4:80/11937/index.m3u8?token=74F13A6D9308
 #EXTINF:-1 group-title="Azərbaycan",Arb Günəş
 https://sunar.impresents.workers.dev/arbgunes
 #EXTINF:-1 group-title="Azərbaycan",LİVE TV
